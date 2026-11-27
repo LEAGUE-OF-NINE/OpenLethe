@@ -5,8 +5,10 @@
       "requireIDList": [
         "CheckAwakenLevel4"
       ],
+      "synergyGenerateType": "ADDED_UNIT",
       "synergyCountCondition": [
         {
+          "conditionType": "ADDED_UNIT",
           "keyword": "MAGICAL_GIRL",
           "value": 2
         }
@@ -21,8 +23,10 @@
       "requireIDList": [
         "CheckAwakenLevel4"
       ],
+      "synergyGenerateType": "ADDED_UNIT",
       "synergyCountCondition": [
         {
+          "conditionType": "ADDED_UNIT",
           "keyword": "MAGICAL_GIRL",
           "value": 3
         }
@@ -31,6 +35,49 @@
         10,
         1,
         1
+      ]
+    },
+    {
+      "id": 50003,
+      "requireIDList": [
+        "CheckAwakenLevel5"
+      ],
+      "synergyGenerateType": "ALL_UNIT",
+      "synergyCountCondition": [
+        {
+          "conditionType": "ALL_UNIT",
+          "keyword": "FOURTH_MATCH_FLAME",
+          "value": 2
+        }
+      ],
+      "controlValueList": [
+        3,
+        20,
+        5,
+        40,
+        7,
+        60,
+        10,
+        80,
+        20
+      ]
+    },
+    {
+      "id": 50004,
+      "rootPassiveID": 50003,
+      "requireIDList": [
+        "CheckAwakenLevel5"
+      ],
+      "synergyGenerateType": "ALL_UNIT",
+      "synergyCountCondition": [
+        {
+          "conditionType": "ALL_UNIT",
+          "keyword": "FOURTH_MATCH_FLAME",
+          "value": 3
+        }
+      ],
+      "controlValueList": [
+        25
       ]
     }
   ]

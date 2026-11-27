@@ -8708,7 +8708,7 @@
       "maxStack": 30,
       "list": [
         {
-          "ability": "RyoshuSlotPlusA1C9BreakRecover",
+          "ability": "RecoverBreakOnRoundStart",
           "value": 1
         }
       ]
@@ -8838,6 +8838,45 @@
       ]
     },
     {
+      "id": "BurningMatch",
+      "buffClass": "CountableBuff",
+      "buffType": "Negative",
+      "canBeDespelled": true,
+      "destroyableOnDie": true,
+      "destroyableOnRetreat": true,
+      "maxStack": 100,
+      "maxTurn": 4,
+      "list": [
+        {
+          "ability": "BurningMatchOnTakeAttackDmg",
+          "buffData": {
+            "buffKeyword": "BurningMatch",
+            "stack": 5,
+            "turn": 0,
+            "limit": 1
+          }
+        },
+        {
+          "ability": "BurningMatchMaxTurn",
+          "value": 44,
+          "attribute": "CRIMSON"
+        },
+        {
+          "ability": "GiveBuffOnRoundEnd",
+          "buffData": {
+            "buffKeyword": "BurningMatch",
+            "target": "Self",
+            "stack": 0,
+            "turn": 1,
+            "activeRound": 0
+          }
+        },
+        {
+          "ability": "ActivateBuffEffectOnceBurningMatch"
+        }
+      ]
+    },
+    {
       "id": "BattleFieldKnow",
       "buffClass": "NonvolatileBuff",
       "buffType": "Positive",
@@ -8868,7 +8907,7 @@
           }
         },
         {
-          "ability": "RyoshuSlotPlusA1C9BreakRecover",
+          "ability": "RecoverBreakOnRoundStart",
           "value": 2
         },
         {
@@ -8975,6 +9014,320 @@
           "ability": "DestroyOnRoundStartIfAssociationAbsent_WEDGE"
         }
       ]
+    },
+    {
+      "id": "RougeGregRed",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Positive",
+      "maxStack": 1,
+      "canBeDespelled": false,
+      "destroyableOnDie": true,
+      "destroyableOnRetreat": false,
+      "list": [
+        {
+          "ability": "RougeGregController"
+        },
+        {
+          "ability": "RougeGregRedAbility",
+          "value": 10
+        }
+      ],
+      "categoryKeywordList": [
+        "ROUGE_GREG"
+      ]
+    },
+    {
+      "id": "RougeGregYellow",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Positive",
+      "maxStack": 1,
+      "canBeDespelled": false,
+      "destroyableOnDie": true,
+      "destroyableOnRetreat": false,
+      "list": [
+        {
+          "ability": "RougeGregController"
+        }
+      ],
+      "categoryKeywordList": [
+        "ROUGE_GREG"
+      ]
+    },
+    {
+      "id": "RougeGregBlue",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Positive",
+      "maxStack": 1,
+      "canBeDespelled": false,
+      "destroyableOnDie": true,
+      "destroyableOnRetreat": false,
+      "list": [
+        {
+          "ability": "RougeGregController"
+        },
+        {
+          "ability": "RougeGregBlueAbility"
+        }
+      ],
+      "categoryKeywordList": [
+        "ROUGE_GREG"
+      ]
+    },
+    {
+      "id": "RougeGregWarmUp",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Positive",
+      "maxStack": 2,
+      "canBeDespelled": false,
+      "destroyableOnDie": false,
+      "destroyableOnRetreat": false,
+      "list": [
+        {
+          "ability": "AtkDamageMultiplierByStack",
+          "value": 0.05
+        }
+      ]
+    },
+    {
+      "id": "RougeGregLink",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Neutral",
+      "maxStack": 1,
+      "canBeDespelled": false,
+      "destroyableOnDie": true,
+      "destroyableOnRetreat": true,
+      "list": [
+        {
+          "ability": "RougeGregYellowAbility",
+          "attribute": "SCARLET",
+          "buffData": {
+            "value": 0.05,
+            "limit": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "RougeGregAutoHeal",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Positive",
+      "maxStack": 3,
+      "canBeDespelled": false,
+      "destroyableOnDie": true,
+      "destroyableOnRetreat": true,
+      "list": [
+        {
+          "ability": "RougeGregAutoHealAbility",
+          "value": 0.06
+        }
+      ]
+    },
+    {
+      "id": "GoldBuffet",
+      "iconId": "BuffetGoldenClothes",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Positive",
+      "maxStack": 1,
+      "canBeDespelled": false,
+      "destroyableOnDie": false,
+      "destroyableOnRetreat": false,
+      "list": [
+        {
+          "ability": "DefenseLevelAdder",
+          "value": 3
+        },
+        {
+          "ability": "GoldBuffetRecoverBreakOnRoundEnd"
+        }
+      ]
+    },
+    {
+      "id": "BulletJoesu",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Neutral",
+      "canBeDespelled": false,
+      "destroyableOnDie": false,
+      "destroyableOnRetreat": false,
+      "destroyableOnZero": false,
+      "maxStack": 6,
+      "list": [
+        {
+          "ability": "GiveBuffToMainTargetOnSAByUsedStack",
+          "buffData": {
+            "buffKeyword": "MoodooJoesu",
+            "target": "Target",
+            "stack": 1,
+            "turn": 0,
+            "activeRound": 0
+          }
+        }
+      ],
+      "categoryKeywordList": [
+        "RESOURCE",
+        "BULLET",
+        "CAN_GET_ONLY_BY_SYSTEM"
+      ]
+    },
+    {
+      "id": "MoodooJoesu",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Negative",
+      "canBeDespelled": true,
+      "destroyableOnDie": false,
+      "destroyableOnRetreat": true,
+      "maxStack": 6,
+      "list": [
+        {
+          "ability": "AttackLevelAdderByBuffStackDivideCeil",
+          "buffData": {
+            "buffKeyword": "MoodooJoesu",
+            "stack": 3,
+            "value": -1
+          }
+        },
+        {
+          "ability": "DefenseLevelAdderByBuffStackDivideCeil",
+          "buffData": {
+            "buffKeyword": "MoodooJoesu",
+            "stack": 2,
+            "value": -1
+          }
+        },
+        {
+          "ability": "LoseStackOnRoundEnd",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "RuleDontA",
+      "buffClass": "VolatileBuff",
+      "buffType": "Neutral",
+      "canBeDespelled": false,
+      "destroyableOnDie": true,
+      "destroyableOnRetreat": false,
+      "maxStack": 1,
+      "list": [
+        {
+          "ability": "RuleDontA",
+          "value": 1,
+          "buffData": {
+            "buffKeyword": "RuleViolation",
+            "target": "Self",
+            "stack": 1,
+            "turn": 0,
+            "activeRound": 0,
+            "value": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "RuleDontB",
+      "iconId": "RestrictTier1",
+      "buffClass": "VolatileBuff",
+      "buffType": "Neutral",
+      "canBeDespelled": false,
+      "destroyableOnDie": true,
+      "destroyableOnRetreat": false,
+      "maxStack": 1,
+      "list": [
+        {
+          "ability": "RuleDontB",
+          "value": 1,
+          "buffData": {
+            "buffKeyword": "RuleViolation",
+            "target": "Self",
+            "stack": 1,
+            "turn": 0,
+            "activeRound": 0,
+            "value": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "RuleDontC",
+      "buffClass": "VolatileBuff",
+      "buffType": "Neutral",
+      "canBeDespelled": false,
+      "destroyableOnDie": true,
+      "destroyableOnRetreat": false,
+      "maxStack": 1,
+      "list": [
+        {
+          "ability": "RuleDontC",
+          "value": 1,
+          "buffData": {
+            "buffKeyword": "RuleViolation",
+            "target": "Self",
+            "stack": 1,
+            "turn": 0,
+            "activeRound": 0,
+            "value": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "RuleViolation",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Negative",
+      "canBeDespelled": false,
+      "destroyableOnDie": false,
+      "destroyableOnRetreat": false,
+      "maxStack": 3,
+      "list": [
+        {
+          "ability": "TakeAtkDamageMultiplierByDefaultSkillStack",
+          "value": 0.05,
+          "buffData": {
+            "value": 10117
+          }
+        },
+        {
+          "ability": "TakeAtkDamageMultiplierBySkillIdStack",
+          "value": 0.2,
+          "buffData": {
+            "value": 1011705
+          }
+        },
+        {
+          "ability": "DestroyOnRoundStartIfUnitAbsentRuleViolation",
+          "value": 10117
+        },
+        {
+          "ability": "TransferOnRSIfDeadRuleViolation",
+          "value": 10117
+        }
+      ]
+    },
+    {
+      "id": "RuleSanction",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Neutral",
+      "canBeDespelled": false,
+      "destroyableOnDie": false,
+      "destroyableOnRetreat": false,
+      "maxStack": 5,
+      "list": [
+        {
+          "ability": "OneSideAttackOnEndSkillOfMostBuffEnemyRuleSanction",
+          "value": 3,
+          "buffData": {
+            "buffKeyword": "RuleViolation",
+            "value": 1011705,
+            "limit": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "MoreJoesu",
+      "buffClass": "TypoOnlyBuff",
+      "buffType": "Neutral",
+      "canBeDespelled": false,
+      "list": []
     }
   ]
 }

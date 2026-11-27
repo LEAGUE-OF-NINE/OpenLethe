@@ -1711,7 +1711,7 @@
     {
       "id": 1051111,
       "name": "Duel Livestream",
-      "desc": "Gain 1 [Agility] next turn for every 3 [Breath] Potency on self at Turn End (max 2)\nOn Hit using Base Attack Skills: Inflict [ConcentratedAttackMeursault] next turn (once per Skill)\n<style=\"highlight\">If this unit attacked the Slot that has [ConcentratedAttackMeursault] and defeated its owner or broke the Part, heal 7 SP</style>",
+      "desc": "Gain 1 [Agility] next turn for every 3 [Breath] Potency on self at Turn End (max 2)\nOn Hit using Base Skills: Inflict [ConcentratedAttackMeursault] next turn (once per Skill)\n<style=\"highlight\">If this unit attacked the Slot that has [ConcentratedAttackMeursault] and defeated its owner or broke the Part, heal 7 SP</style>",
       "summary": "Turn End: Gain [Agility] based on [Breath] Count on self. On Hit using a Base Skill, inflict [ConcentratedAttackMeursault] next turn. Heals SP On Kill"
     },
     {
@@ -2501,7 +2501,7 @@
     {
       "id": 1071402,
       "name": "Gamefowl",
-      "desc": "When activating [HeishouCombo], The Lord of Hongyuan Hong Lu gains the following effect as the [HeishouComboCountHonglu] effect:\n- On Hit with this unit's Base Attack Skill: Deal 5% of Gluttony damage dealt as Wrath damage\n\nCannot be Staggered or fall below 1 HP due to [Combustion] damage.\n\nGain 3 [ChickenStance] and +3 [Combustion] Count in the same turn it Substitutes or Returns in.",
+      "desc": "When activating [HeishouCombo], The Lord of Hongyuan Hong Lu gains the following effect as the [HeishouComboCountHonglu] effect:\n- On Hit using this unit's Base Skill: Deal 5% of Gluttony damage dealt as Wrath damage\n\nCannot be Staggered or fall below 1 HP due to [Combustion] damage.\n\nGain 3 [ChickenStance] and +3 [Combustion] Count in the same turn it Substitutes or Returns in.",
       "summary": ""
     },
     {
@@ -3360,8 +3360,8 @@
     {
       "id": 1031521,
       "name": "Formation Conservation",
-      "desc": "All allied [PersonalityCharge] take -2% damage this turn for every allied [PersonalityCharge] on the field at Combat Start (max -10%)",
-      "summary": "Allied [PersonalityCharge] take less damage"
+      "desc": "All allied [PersonalityCharge]s take -2% damage this turn for every allied [PersonalityCharge] on the field at Combat Start (max -10%)",
+      "summary": "Allied [PersonalityCharge]s take less damage"
     },
     {
       "id": 1101602,
@@ -3554,6 +3554,51 @@
       "name": "Keeping Pace",
       "desc": "Turn End: Apply 1 [Agility] next turn on the allied Identity with the slowest Speed (prioritize \"Fixer\" Identities)\n- If the said Identity is a \"Fixer\", apply 1 [AttackUp] and 1 [Agility] next turn instead",
       "summary": "Apply [Agility] next turn for the slowest ally\nIf the said ally is a \"Fixer\", apply [Agility] and [AttackUp] next turn"
+    },
+    {
+      "id": 1011701,
+      "name": "Expiatory Embossing",
+      "desc": "At 3+ [ChargeNoirAlly] Potency, On Base Attack Skill Use, convert the final Coin to [SuperCoin]\n\nWhen gaining [BulletJoesu] from [MoreJoesu], heal 2% HP for every [BulletJoesu] gained (10% per turn)\n- If this effect healed beyond max HP, gain excess healing as Shield next turn"
+    },
+    {
+      "id": 1011702,
+      "name": "Reaping Raw Hide: Original Sin Style",
+      "desc": "Always Active: Begin Encounters with 6 [BulletJoesu]\n\nTurn End: At fewer than 6 [BulletJoesu], [MoreJoesu]\n\nAt Coin Start of a Coin that spends [BulletJoesu], if this unit does not have enough [BulletJoesu], take (missing [BulletJoesu] x 3)% HP damage (including Shield damage) and gain necessary amount of [BulletJoesu] for the Coin\n- This damage does not Stagger or reduce this unit's HP below 1\n\nGain 1 [ChargeNoirAlly] Potency every time this unit consumes 10 cumulative [ChargeNoirAlly] Count in this Encounter"
+    },
+    {
+      "id": 1011703,
+      "name": "Rules of the Tannery",
+      "desc": "Turn Start: If no enemies have 3 [RuleViolation], randomly impose one of the following Rules on 1 enemy that has an Attack Skill equipped (in Focused Encounters, a random Part)\n- [RuleDontA]\n- [RuleDontB]\n- [RuleDontC]\n\nRule imposition prioritizes the enemy this unit most recently attacked as the main target. If no enemies meet that criteria, or if the enemy that does is defeated, prioritizes the enemy that has the highest Core HP (excluding untargetable enemies)\n\nIf any of the following conditions are met, gain 1 [RuleSanction] and +4 [ChargeNoirAlly] Count\n- When the target violates a Rule this unit imposed\n- When there is an enemy that has 3 [RuleViolation] at Turn Start\n\nAt 3+ [RuleSanction], at Base Attack Skill End, use \"Punishing Burnishing Finishing\" as an Unopposed Attack against the target that has the highest [RuleViolation] on the field (once per turn; in Focused Encounters, the Part)"
+    },
+    {
+      "id": 1011711,
+      "name": "Expiatory Embossing",
+      "desc": "At 3+ [ChargeNoirAlly] Potency, On Base Attack Skill Use, convert the final Coin to [SuperCoin]\n\nWhen gaining [BulletJoesu] from [MoreJoesu], heal <style=\"highlight\">4</style>% HP for every [BulletJoesu] gained (<style=\"highlight\">20</style>% per turn)\n- If this effect healed beyond max HP, gain excess healing as Shield next turn"
+    },
+    {
+      "id": 1011721,
+      "name": "The Difference Between a Rule and a Law",
+      "desc": "Combat End: 1 allied [PersonalityCharge] that has the lowest [Charge] Count gains +1 [Charge] Count (if the said ally is a \"Sisyphe\" Identity, it gains +2 [Charge] Count instead)\n- Does not interact with Unique [Charge] that has fixed Potency"
+    },
+    {
+      "id": 1121701,
+      "name": "All right, suppose I'll get wheeling then, huh?",
+      "desc": "Combat Start: Gain 1 [RougeGregAutoHeal]\nCombat Start: Gain +(Lust Reson.) [ChargeRougeAlly] Count (max 7)"
+    },
+    {
+      "id": 1121702,
+      "name": "A new Voice... A new, <i>Crimson</i> Voice",
+      "desc": "Gain 1 [ChargeRougeAlly] Potency for every 10 cumulative [ChargeRougeAlly] Count this unit consumes in this Encounter\n\nIf Haute Couture::The Crimson God of Le Rouge Sinclair is on the field, apply 1 [GoldBuffet]\n\nTurn Start: At max [RougeGregWarmUp], allied Haute Couture::The Crimson God of Le Rouge Sinclair Identity gains the following effects while under the [TransformSinclair] state (once per Encounter):\n- Gain 1 [RougeFamilySinclair]\n- [ChargeRougeAlly] Count max cap +5\n- Gain +5 [ChargeRougeAlly] Count before using the \"La Voracité\" and \"La Castration\" Skills"
+    },
+    {
+      "id": 1121703,
+      "name": "Skein in a Snarl",
+      "desc": "HP consumption effects from this unit's Base Skills do not Stagger or reduce this unit's HP below 1 (At 1 HP, Base Skill effects that consume HP will be activated for free)\n\nAt Attack End of Lust Skill used against an enemy by the ally that has [RougeGregLink], this unit uses the \"Draw Forth the Thread\" Skill against the main target of the said attack (once per turn)\n- If the main target is already defeated, the \"Draw Forth the Thread\" Skill is used against a random enemy\n- When using the \"Draw Forth the Thread\" Skill due to this effect, gain 1 [RougeGregWarmUp]"
+    },
+    {
+      "id": 1121721,
+      "name": "Darning",
+      "desc": "Combat Start: Apply 1 [RougeGregAutoHeal] on 1 ally that has the lowest current HP percentage"
     }
   ]
 }

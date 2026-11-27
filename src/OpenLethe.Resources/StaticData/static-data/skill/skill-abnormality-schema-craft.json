@@ -1,0 +1,322 @@
+{
+  "list": [
+    {
+      "id": 601101,
+      "skillTier": 1,
+      "skillData": [
+        {
+          "iconID": 803203,
+          "canTeamKill": false,
+          "canDuel": true,
+          "canChangeTarget": true,
+          "attributeType": "AMBER",
+          "atkType": "HIT",
+          "defType": "ATTACK",
+          "skillMotion": "S3",
+          "viewType": "ENCOUNTER",
+          "parryingCloseType": "NEAR",
+          "targetNum": 1,
+          "defaultValue": 3,
+          "skillLevelCorrection": 2,
+          "skillTargetType": "RANDOM",
+          "importanceLevel": 1,
+          "abilityScriptList": [
+            {
+              "scriptName": "EmptyBackHead"
+            },
+            {
+              "scriptName": "CoinScaleAdderOnUseViaBuffDevide",
+              "buffData": {
+                "buffKeyword": "DogThunder",
+                "buffOwner": "AbnormalitySelf",
+                "stack": 1,
+                "turn": 0,
+                "activeRound": 0,
+                "value": 1,
+                "limit": 3
+              }
+            },
+            {
+              "scriptName": "AttackDmgUpOnUseLacerationAndBurstCheckTargetBuff",
+              "value": 1,
+              "buffData": {
+                "buffKeyword": "Laceration",
+                "stack": 5,
+                "value": 0.15,
+                "limit": 60
+              }
+            },
+            {
+              "scriptName": "ChangeSuperCoinViaBuffCheck",
+              "buffData": {
+                "buffKeyword": "ElectricShock",
+                "buffOwner": "Target",
+                "stack": 3
+              }
+            },
+            {
+              "scriptName": "122303DmgCut",
+              "value": -0.5
+            }
+          ],
+          "coinList": [
+            {
+              "operatorType": "ADD",
+              "scale": 4,
+              "abilityScriptList": [
+                {
+                  "scriptName": "ConditionalSuperCoin"
+                },
+                {
+                  "scriptName": "GiveBuffOnSucceedAttack",
+                  "buffData": {
+                    "buffKeyword": "Burst",
+                    "target": "Target",
+                    "stack": 5,
+                    "activeRound": 1
+                  }
+                }
+              ]
+            },
+            {
+              "operatorType": "ADD",
+              "scale": 4,
+              "abilityScriptList": [
+                {
+                  "scriptName": "ConditionalSuperCoin"
+                },
+                {
+                  "scriptName": "GiveBuffOnSucceedAttack",
+                  "buffData": {
+                    "buffKeyword": "Burst",
+                    "target": "Target",
+                    "stack": 0,
+                    "turn": 4,
+                    "activeRound": 1
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 601102,
+      "skillTier": 2,
+      "skillData": [
+        {
+          "iconID": 803206,
+          "canTeamKill": false,
+          "canDuel": true,
+          "canChangeTarget": true,
+          "attributeType": "VIOLET",
+          "atkType": "SLASH",
+          "defType": "ATTACK",
+          "skillMotion": "S6",
+          "viewType": "ENCOUNTER",
+          "parryingCloseType": "NEAR",
+          "targetNum": 1,
+          "defaultValue": 3,
+          "skillLevelCorrection": 2,
+          "skillTargetType": "RANDOM",
+          "importanceLevel": 1,
+          "abilityScriptList": [
+            {
+              "scriptName": "EmptyBack"
+            },
+            {
+              "scriptName": "CoinScaleAdderOnUseViaBuffDevide",
+              "buffData": {
+                "buffKeyword": "DogThunder",
+                "buffOwner": "AbnormalitySelf",
+                "stack": 1,
+                "turn": 0,
+                "activeRound": 0,
+                "value": 1,
+                "limit": 3
+              }
+            },
+            {
+              "scriptName": "AttackDmgUpOnUseLacerationAndBurstCheckTargetBuff",
+              "value": 1,
+              "buffData": {
+                "buffKeyword": "Laceration",
+                "stack": 5,
+                "value": 0.2,
+                "limit": 80
+              }
+            },
+            {
+              "scriptName": "ChangeSuperCoinViaBuffCheck",
+              "buffData": {
+                "buffKeyword": "ElectricShock",
+                "buffOwner": "Target",
+                "stack": 3
+              }
+            },
+            {
+              "scriptName": "122303DmgCut",
+              "value": -0.5
+            }
+          ],
+          "coinList": [
+            {
+              "operatorType": "ADD",
+              "scale": 5,
+              "abilityScriptList": [
+                {
+                  "scriptName": "ConditionalSuperCoin"
+                },
+                {
+                  "scriptName": "GiveBuffOnSucceedAttack",
+                  "buffData": {
+                    "buffKeyword": "Burst",
+                    "target": "Target",
+                    "stack": 5,
+                    "turn": 2,
+                    "activeRound": 1
+                  }
+                }
+              ]
+            },
+            {
+              "operatorType": "ADD",
+              "scale": 5,
+              "abilityScriptList": [
+                {
+                  "scriptName": "ConditionalSuperCoin"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 601103,
+      "skillTier": 3,
+      "skillData": [
+        {
+          "iconID": 803207,
+          "canTeamKill": false,
+          "canDuel": true,
+          "canChangeTarget": true,
+          "attributeType": "VIOLET",
+          "atkType": "SLASH",
+          "defType": "ATTACK",
+          "skillMotion": "S9",
+          "viewType": "ENCOUNTER",
+          "parryingCloseType": "NEAR",
+          "targetNum": 3,
+          "defaultValue": 20,
+          "skillLevelCorrection": 2,
+          "skillTargetType": "RANDOM",
+          "importanceLevel": 3,
+          "abilityScriptList": [
+            {
+              "scriptName": "EmptyBack"
+            },
+            {
+              "scriptName": "TargetNumAdderOnUseViaDivideBuffStackWithLimit",
+              "value": 2,
+              "buffData": {
+                "buffKeyword": "ElectricPolePower",
+                "buffOwner": "Self",
+                "stack": 1,
+                "turn": 0,
+                "value": 1,
+                "limit": 5
+              }
+            },
+            {
+              "scriptName": "SkillPowerResultAdderViaOnUseBuffCheckDevideByStack",
+              "buffData": {
+                "buffKeyword": "ElectricPolePower",
+                "buffOwner": "Self",
+                "stack": 1,
+                "turn": 0,
+                "value": 1
+              }
+            },
+            {
+              "scriptName": "AttackDmgUpOnUseViaBuffCheckDivideByStack",
+              "buffData": {
+                "buffKeyword": "ElectricPolePower",
+                "buffOwner": "Self",
+                "stack": 1,
+                "turn": 0,
+                "value": 0.1,
+                "limit": 150
+              }
+            },
+            {
+              "scriptName": "AttackDmgUpOnUseLacerationAndBurstCheckTargetBuff",
+              "value": 1,
+              "buffData": {
+                "buffKeyword": "Laceration",
+                "stack": 5,
+                "value": 0.15,
+                "limit": 60
+              }
+            },
+            {
+              "scriptName": "122303DmgCut",
+              "value": -0.5
+            },
+            {
+              "scriptName": "DestroyBuffOnEndSkill",
+              "buffData": {
+                "buffKeyword": "ElectricPolePower",
+                "target": "Self"
+              }
+            }
+          ],
+          "coinList": [
+            {
+              "operatorType": "SUB",
+              "scale": 4,
+              "grade": 2,
+              "color": "GREY",
+              "abilityScriptList": [
+                {
+                  "scriptName": "SuperCoin"
+                },
+                {
+                  "scriptName": "GiveBuffOnSucceedAttack",
+                  "buffData": {
+                    "buffKeyword": "Burst",
+                    "target": "Target",
+                    "stack": 10,
+                    "activeRound": 1
+                  }
+                }
+              ]
+            },
+            {
+              "operatorType": "SUB",
+              "scale": 4,
+              "grade": 2,
+              "color": "GREY",
+              "abilityScriptList": [
+                {
+                  "scriptName": "SuperCoin"
+                },
+                {
+                  "scriptName": "GiveBuffOnSucceedAttack",
+                  "buffData": {
+                    "buffKeyword": "Burst",
+                    "target": "Target",
+                    "stack": 0,
+                    "turn": 2,
+                    "activeRound": 1
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

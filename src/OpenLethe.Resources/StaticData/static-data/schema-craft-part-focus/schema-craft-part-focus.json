@@ -1,0 +1,38 @@
+{
+  "list": [
+    {
+      "unitId": 6011,
+      "rules": [
+        {
+          "id": "pole_charge",
+          "part": "BACK",
+          "condition": { "type": "Script" },
+          "trigger": "Rise",
+          "until": "CycleEnd",
+          "hideOnPartDestroyed": true,
+          "hideOnConditionLost": true,
+          "textKey": "limtochess_part_focus_6011_pole",
+          "priority": 0,
+          "showResult": true,
+          "iconBuffKeyword": "ElectricPolePower"
+        }
+      ]
+    },
+    {
+      "unitId": 6002,
+      "rules": [
+        {
+          "id": "battojutsu",
+          "part": "",
+          "condition": { "type": "Script" },
+          "trigger": "Rise",
+          "until": "CycleEnd",
+          "hideOnPartDestroyed": false,
+          "hideOnConditionLost": true,
+          "textKey": "",
+          "priority": 0
+        }
+      ]
+    }
+  ]
+}

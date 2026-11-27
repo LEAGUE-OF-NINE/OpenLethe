@@ -1,0 +1,140 @@
+{
+  "list": [
+    {
+      "id": "ElectricPolePower",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Positive",
+      "canBeDespelled": false,
+      "destroyableOnDie": true,
+      "destroyableOnRetreat": true,
+      "maxStack": 10,
+      "list": [
+        {
+          "ability": "ElectricPolePower",
+          "value": -1.0
+        },
+        {
+          "ability": "IgnoreBreakExceptForcedCaseViaBuffCheck",
+          "buffData": {
+            "buffKeyword": "ElectricPolePower",
+            "buffOwner": "Self",
+            "stack": 1,
+            "turn": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "SweeperSchema",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Neutral",
+      "canBeDespelled": false,
+      "destroyableOnZero": true,
+      "maxStack": 10,
+      "list": [
+        {
+          "ability": "LoseStackOnRoundEnd",
+          "value": 1
+        }
+      ],
+      "categoryKeywordList": []
+    },
+    {
+      "id": "BlackCloudBladeEnemy",
+      "iconId": "BlackCloudBlade",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Positive",
+      "canBeDespelled": false,
+      "destroyableOnDie": true,
+      "destroyableOnRetreat": true,
+      "maxStack": 1,
+      "list": [
+        {
+          "ability": "SkillPowerResultAdderAsStack",
+          "atk": "SLASH",
+          "value": 1
+        },
+        {
+          "ability": "GiveBuffOnSA",
+          "atk": "SLASH",
+          "buffData": {
+            "buffKeyword": "Laceration",
+            "target": "Target",
+            "stack": 1,
+            "turn": 0,
+            "activeRound": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "EngageToBattleEnemy",
+      "iconId": "EngageToBattle",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Positive",
+      "canBeDespelled": false,
+      "destroyableOnDie": true,
+      "destroyableOnRetreat": true,
+      "maxStack": 1,
+      "list": [
+        {
+          "ability": "GiveBuffStackAdderIfNotZero",
+          "buffData": {
+            "buffKeyword": "Laceration",
+            "stack": 1
+          }
+        },
+        {
+          "ability": "GiveBuffTurnAdderIfNotZero",
+          "buffData": {
+            "buffKeyword": "Laceration",
+            "turn": 1
+          }
+        },
+        {
+          "ability": "EngageToBattle",
+          "buffData": {
+            "buffKeyword": "SlashResultUp",
+            "target": "Self",
+            "stack": 1,
+            "turn": 0,
+            "activeRound": 0
+          }
+        },
+        {
+          "ability": "EngageToBattle",
+          "buffData": {
+            "buffKeyword": "SlashDamageUp",
+            "target": "Self",
+            "stack": 3,
+            "turn": 0,
+            "activeRound": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "SharpSensibility",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Neutral",
+      "destroyableOnZero": false,
+      "canBeDespelled": false,
+      "destroyableOnDie": true,
+      "destroyableOnRetreat": true,
+      "maxStack": 100,
+      "list": [
+        {
+          "ability": "GiveBuffOnSAIfBattojutsuRound",
+          "value" :  600203,
+          "buffData": {
+            "buffKeyword": "SharpSensibility",
+            "target": "Self",
+            "stack": 10,
+            "turn": 0,
+            "activeRound": 0
+          }
+        }
+      ]
+    }
+  ]
+}
