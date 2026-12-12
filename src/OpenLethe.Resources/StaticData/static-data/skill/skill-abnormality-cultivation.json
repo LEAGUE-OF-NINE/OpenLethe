@@ -17,6 +17,7 @@
           "skillLevelCorrection": 0,
           "defaultValue": 8,
           "skillMotion": "S1",
+          "range": 5,
           "viewType": "BATTLE",
           "parryingCloseType": "NEAR",
           "abilityScriptList": [
@@ -91,6 +92,7 @@
           "skillLevelCorrection": 0,
           "defaultValue": 9,
           "skillMotion": "S2",
+          "range": 5,
           "viewType": "BATTLE",
           "parryingCloseType": "NEAR",
           "abilityScriptList": [
@@ -188,6 +190,7 @@
           "skillLevelCorrection": 0,
           "defaultValue": 10,
           "skillMotion": "S3",
+          "range": 5,
           "viewType": "BATTLE",
           "parryingCloseType": "NEAR",
           "abilityScriptList": [
@@ -249,6 +252,7 @@
           "skillLevelCorrection": 0,
           "defaultValue": 11,
           "skillMotion": "S4",
+          "range": 5,
           "viewType": "ENCOUNTER",
           "parryingCloseType": "NEAR",
           "importanceLevel": 1,
@@ -348,6 +352,8 @@
           "skillLevelCorrection": 0,
           "defaultValue": 12,
           "skillMotion": "S5",
+          "range": 5,
+          "arearange": 3,
           "viewType": "ENCOUNTER",
           "parryingCloseType": "NEAR",
           "importanceLevel": 1,
@@ -476,6 +482,8 @@
           "skillLevelCorrection": 0,
           "defaultValue": 10,
           "skillMotion": "S6",
+          "range": 5,
+          "arearange": 3,
           "viewType": "ENCOUNTER",
           "parryingCloseType": "NEAR",
           "importanceLevel": 1,
@@ -572,6 +580,7 @@
           "skillLevelCorrection": 0,
           "defaultValue": 12,
           "skillMotion": "S7",
+          "range": 5,
           "viewType": "ENCOUNTER",
           "parryingCloseType": "NEAR",
           "importanceLevel": 3,
@@ -690,6 +699,8 @@
           "skillLevelCorrection": 0,
           "defaultValue": 15,
           "skillMotion": "S8",
+          "range": 5,
+          "arearange": 3,
           "viewType": "ENCOUNTER",
           "parryingCloseType": "NEAR",
           "importanceLevel": 3,
@@ -1383,28 +1394,14 @@
                   }
                 },
                 {
-                  "scriptName": "GiveBuffOSAConditional",
+                  "scriptName": "GiveBuffOnSucceedAttackIfHasStack_Laceration5",
                   "buffData": {
                     "buffKeyword": "Laceration",
+                    "buffOwner": "Target",
                     "target": "Target",
                     "stack": 0,
-                    "turn": 0,
+                    "turn": 2,
                     "activeRound": 0
-                  },
-                  "conditionalData": {
-                    "category": "Buff_Stack",
-                    "type": "GreaterEqual",
-                    "value": 5,
-                    "conditionBuffData": {
-                      "buffOwner": "Target"
-                    },
-                    "resultBuffData": {
-                      "buffKeyword": "Laceration",
-                      "target": "Target",
-                      "stack": 0,
-                      "turn": 2,
-                      "activeRound": 0
-                    }
                   }
                 }
               ]
@@ -1823,10 +1820,12 @@
               }
             },
             {
-              "scriptName": "GiveBuffOnUseIfMTHasBuffStack_DrunkBlood1",
+              "scriptName": "GiveBuffOnUseIfHasStack_DrunkBlood",
+              "value": 1,
               "buffData": {
                 "buffKeyword": "Laceration",
                 "target": "Target",
+                "buffOwner": "Target",
                 "stack": 5,
                 "turn": 0,
                 "activeRound": 0

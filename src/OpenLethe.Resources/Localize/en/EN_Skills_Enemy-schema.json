@@ -478,6 +478,217 @@
           ]
         }
       ]
+    },
+    {
+      "id": 600101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "A Necessary Touch",
+          "desc": "[WhenUse] Gain +5 [ChargeRouge] Count\n[WhenUse] If target has 5+ [Laceration], Base Power +1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gain +5 [ChargeRouge] Count"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Oh, not quite the style we want.",
+          "desc": "[WhenUse] Gain +3 [ChargeRouge] Count\n[WhenUse] If target has 5+ [Laceration], Coin Power +1",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Feedback",
+          "desc": "[WhenUse] Coin Power +1 for every 3 [Laceration] Count on target (max 2)\n[WhenUse] At 10+ [ChargeRouge] Count, consume 10 [ChargeRouge] Count on self to gain Coin Power +1; convert all Coins on this Skill into [SuperCoin]\n[WhenUse] Gain +5 [ChargeRouge] Count",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict 3 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict 2 [AttackDown] next turn"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Directing",
+          "desc": "[WhenUse] Final Power +2 (max 10) and deal +10% damage (max 50%) <color=#ff6000><mark=#ff000040><b><u>for every Le Rouge Signature Sleeve Hem Part that is not destroyed</u></b></mark></color>\n[WinDuel] Consume all [ChargeRouge] Count on self and deal +5% damage for every [ChargeRouge] Count consumed (max 100%)\n[DefeatDuel] Deal -80% damage and damage dealt by this Skill cannot Stagger the target",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict +2 [Laceration] Count"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Activate [Laceration] on target once. Target loses 1 [Laceration] Count"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Forceful Feedback",
+          "desc": "[WhenUse] Coin Power +1 for every 3 [Laceration] Count on target (max 2)\n[WhenUse] At 10+ [ChargeRouge] Count, consume 10 [ChargeRouge] Count on self to gain Coin Power +1; convert all Coins on this Skill into [SuperCoin]\n[WhenUse] Gain +5 [ChargeRouge] Count\n[WinDuel] Gain +5 [ChargeRouge] Count",
+          "flavor": "Just <b>who</b> in their right mind considered this a job well done? Show of hands?",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict 2 [Binding] next turn"
+                },
+                {
+                  "desc": "[OnSucceedAttack] At 10+ [ChargeRouge] Count, consume 10 [ChargeRouge] Count on self to Reuse this Coin (once per Skill)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600106,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Your attention, please! I'd like to announce Le Rouge's branding direction going forward.",
+          "desc": "[CantDuel]\n[SupportEnemy]\n\n[WhenUse] All other allies gain +10 [ChargeRouge] Count",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600107,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Rebranding",
+          "desc": "[CantDuel]\n[CantIdentify]\n\n[WhenUse] Turn End: Kill all remaining Le Rouge Senior Staff and gain 1 [RougeManagerInterior] for every Le Rouge Senior Staff killed\n- Gain 1 additional [RougeManagerInterior] Stack for every 25% current HP remaining on the said Le Rouge Senior Staff unit (max 4)\n[EndBattle] Summon 3 Le Rouge Senior Staff next turn",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600501,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Assemble",
+          "desc": "[StartBattle] Summon 2 allies next turn (once per turn)",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,60 @@
+{
+  "list": [
+    {
+      "id": "BLACKYARN_EX",
+      "buffA": {
+        "id": "BlackYarnEX_LowMorale",
+        "iconId": "Normal_Lowmorale",
+        "stack": 1,
+        "turn": 0,
+        "buffClass": "VolatileBuff",
+        "buffType": "Neutral",
+        "canBeDespelled": false,
+        "list": [
+          {
+            "ability": "GiveBuffOnTakeAttackDamageWithSkillLimit_3",
+            "buffData": {
+              "buffKeyword": "TangleBlackYarn",
+              "target": "Target",
+              "stack": 1,
+              "turn": 0,
+              "activeRound": 0
+            }
+          },
+          {
+            "ability": "ParryingResultAdderOnUseIfMainTargetFastestParticipantOrder",
+            "value": 1
+          }
+        ]
+      },
+      "buffB": {
+        "id": "BlackYarnEX_Panic",
+        "iconId": "BlackYarn_Panic",
+        "stack": 1,
+        "turn": 0,
+        "buffClass": "VolatileBuff",
+        "buffType": "Neutral",
+        "canBeDespelled": false,
+        "list": [
+          {
+            "ability": "ToSuperCoinOnBSWithAllParts"
+          },
+          {
+            "ability": "GiveBuffOnTakeAttackDamageWithSkillLimit_6",
+            "buffData": {
+              "buffKeyword": "TangleBlackYarn",
+              "target": "Target",
+              "stack": 1,
+              "turn": 0,
+              "activeRound": 0
+            }
+          },
+          {
+            "ability": "ParryingResultAdderOnUseIfMainTargetFastestParticipantOrder",
+            "value": 3
+          }
+        ]
+      }
+    }
+  ]
+}

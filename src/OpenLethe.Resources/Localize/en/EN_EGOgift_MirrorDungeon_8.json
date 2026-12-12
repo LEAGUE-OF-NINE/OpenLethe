@@ -183,6 +183,109 @@
           "simpleDesc": "Consume E.G.O Resources to deal more damage using Skill 3 and E.G.O Skills"
         }
       ]
+    },
+    {
+      "id": 9303,
+      "name": "Inverted Scale: Flower-burying Wedge",
+      "desc": "[Effects apply only to #1 Deployed Identity]\nEncounter Start: Gain 1 [YesDragonGift]\n\nDeal +1% damage for every 1% missing HP on self\n\nWhen this Identity takes damage that brings its HP down to 0, the damage does not reduce its HP below 1 for the turn, it recovers from Staggers due to damage, and gains Shield equal to 50% of its max HP (once per Encounter; excluding forced Staggers)\n- Shield gained from this effect does not expire at Turn End\n- When this effect activates, [YesDragonGift] expires\n\nTurn Start: If the affected Identity is The Lord of Hongyuan Hong Lu, apply 1 [YesDragonHostility] (once per turn)\n\nWhen an Identity that has [YesDragonHostility] is hit by an enemy, [YesDragonHostility] expires; then, all ally Skills gain Final Power +2 and deal +20% damage for the rest of the turn",
+      "simpleDesc": [
+        {
+          "abilityID": 9303,
+          "simpleDesc": "Gain [YesDragonGift]"
+        },
+        {
+          "abilityID": 93031,
+          "simpleDesc": "Deal more damage based on missing HP on self"
+        },
+        {
+          "abilityID": 93032,
+          "simpleDesc": "HP does not drop below 1; gain Shield"
+        },
+        {
+          "abilityID": 93033,
+          "simpleDesc": "The Lord of Hongyuan Hong Lu gains [YesDragonHostility]"
+        },
+        {
+          "abilityID": 93034,
+          "simpleDesc": "All allied Skills gain Final Power and deal more damage"
+        }
+      ]
+    },
+    {
+      "id": 9304,
+      "name": "Safety Scissors",
+      "desc": "When the ally with the earliest Deployment Order at Turn Start cracks its Coin in a Clash, the Skill gains Clash Power +2 for every broken Coin (max 10)\n\nThe ally with the earliest Deployment Order at Turn Start: At Cracked Unbreakable Coin Attack Start, Final Power +2 and deal +50% damage",
+      "simpleDesc": [
+        {
+          "abilityID": 9304,
+          "simpleDesc": "Gain Clash Power based on broken Coins"
+        },
+        {
+          "abilityID": 93041,
+          "simpleDesc": "Cracked Unbreakable Coins gain Final Power and deal more damage"
+        }
+      ]
+    },
+    {
+      "id": 9305,
+      "name": "Unladen Katanakake",
+      "desc": "Turn Start: Activates when there are 5 or more \"The House of Spiders\" Identities (counts all Identities in the Team)\n\nAllies deal +20% Slash damage\n\n\"The House of Spiders\" units:\n- Skill 1 Clash Power +1\n- Skill 2 Base Power +1\n- Skill 3 Coin Power +(3 / # of Coins) (min 1, rounded down)\n\n[The House of Spiders: Apprentice exclusive effects]\nWhen an Apprentice's Nursefather is in the Team: Skill 3 gains Final Power +2 and deals +20% damage (activates even when the Nursefather is defeated; excluding E.G.O Skills)\n\n[The House of Spiders: Nursefather exclusive effects]\nWhen a Nursefather's Apprentice is in the Team: Skill 3 deals +40% damage (activates even when the Apprentice is defeated; excluding E.G.O Skills)\n\n[Blade of the House of Spiders Ryōshū exclusive effects]\nIf there are no surviving allies, Skills deal +40% damage\nOn final Coin Hit using Rend Space - Echoshear [空間斬 - 殘], deal Slash damage equal to 40% of the Coin's final damage",
+      "simpleDesc": [
+        {
+          "abilityID": 9305,
+          "simpleDesc": "Allies deal more Slash damage"
+        },
+        {
+          "abilityID": 93051,
+          "simpleDesc": "Skills 1, 2, and 3 gain Power"
+        },
+        {
+          "abilityID": 93055,
+          "simpleDesc": "Skill 3 gains Final Power and deals more damage"
+        },
+        {
+          "abilityID": 93052,
+          "simpleDesc": "Skill 3 deals more damage"
+        },
+        {
+          "abilityID": 93053,
+          "simpleDesc": "Skills deal more damage"
+        },
+        {
+          "abilityID": 93054,
+          "simpleDesc": "Deal Slash damage based on final damage"
+        }
+      ]
+    },
+    {
+      "id": 9306,
+      "name": "RandomizedCyclicalRewardApparatus",
+      "desc": "Turn Start: Gain (Current Turn Count + Floor Count) [RailWayTwoGift]\n- [RailWayTwoGift] randomly gives one of the following effects (max 15 times):\n  · Deal +10% Wrath damage\n  · Deal +10% Lust damage\n  · Deal +10% Sloth damage\n  · Deal +10% Gluttony damage\n  · Deal +10% Gloom damage\n  · Deal +10% Pride damage\n  · Deal +10% Envy damage",
+      "simpleDesc": [
+        {
+          "abilityID": 9306,
+          "simpleDesc": "Gain [RailWayTwoGift]"
+        }
+      ]
+    },
+    {
+      "id": 9307,
+      "name": "The Egg of an Abnormality that Scattered Pink Petals",
+      "desc": "When the ally with the earliest Deployment Order hits an enemy, if no target has [AlriuneGift], inflict [AlriuneGift] on the target of the said attack (once per turn; in Focused Encounters, the Part)\n- The said ally's Base Attack Skills gain Final Power +1 and deal +10% damage against targets that have [AlriuneGift]\n- When a target that has [AlriuneGift] is defeated, remove [AlriuneGift] and deal 1~500 Gluttony damage 3 times to 1 random enemy (once per turn; in Focused Encounters, also activates when the Part is destroyed or severed)",
+      "simpleDesc": [
+        {
+          "abilityID": 9307,
+          "simpleDesc": "Inflict [AlriuneGift]"
+        },
+        {
+          "abilityID": 93071,
+          "simpleDesc": "Gain Final Power and deal more damage"
+        },
+        {
+          "abilityID": 93072,
+          "simpleDesc": "Deal Gluttony damage to a random enemy"
+        }
+      ]
     }
   ]
 }

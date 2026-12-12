@@ -1937,7 +1937,7 @@
     {
       "id": "BurstPoison",
       "name": "Deathrite【Venom】",
-      "desc": "Base Stack: 5\n- Deathrite\n- When getting Rupture triggered by a Critical Hit from the target, lose 1 Stack\n- When losing Stacks due to this effect, gain 1 Offense Level Down or 1 Defense Level Down (3 times per turn)\n- When losing Stacks due to this effect, if the Stack drops to 0, take Gluttony damage equal to Rupture Potency on self\n- ※ Cannot gain additional Stacks of this effect while it is already active",
+      "desc": "- Base Stack: 5\n- Deathrite\n- When getting Rupture triggered by a Critical Hit from the target, lose 1 Stack\n- When losing Stacks due to this effect, gain 1 Offense Level Down or 1 Defense Level Down (3 times per turn)\n- When losing Stacks due to this effect, if the Stack drops to 0, take Gluttony damage equal to Rupture Potency on self\n- ※ Cannot gain additional Stacks of this effect while it is already active",
       "summary": "",
       "undefined": "-"
     },
@@ -2189,7 +2189,7 @@
     {
       "id": "HeishouComboCountHonglu",
       "name": "Heishou Bolus Contamination [黑獣丸染]",
-      "desc": "- Max Stack: 11\n- Empowers The Lord of Hongyuan Hong Lu based on which Heishou he activated combo with\n- The Heishou Bolus Contamination effects can stack with each other\n\n· Heishou - Mao Adept Faust: take -5% damage from Skills\n· Heishou - Mao Ryōshū: if this unit's Speed is faster than the target's, deal +5% damage\n· Heishou - Mao Outis: inflict +1 Rupture Count On Hit with Unopposed Attacks (once per turn)\n· Heishou - Si Rodion: Inflict 1 Rupture On Critical Hit (3 times per turn)\n· Heishou - Si Gregor: Gain +1 Poise Count when dealing Rupture damage (once per turn)",
+      "desc": "- Max Stack: 11\n- Empowers The Lord of Hongyuan Hong Lu based on which Heishou he activated combo with\n- The Heishou Bolus Contamination effects can stack with each other\n\n  · Heishou - Wu Adept Yi Sang: On Hit with a Base Skill's Final Coin, trigger Tremor Burst once (once per turn)\n  · Heishou - Mao Adept Faust: take -5% damage from Skills\n  · Heishou - Wei Don Quixote: Inflict 1 Sinking upon inflicting Rupture Potency or Count by using a Skill (3 times per turn)\n  · Heishou - Mao Ryōshū: if this unit's Speed is faster than the target's, deal +5% damage\n  · Heishou - Si Adept Meursault: Base Skills gain Final Power +2; when bestowing Exalted Command on allied <H Corp.> Identities, apply 2 Damage Up on the said Identity; when an allied <H Corp.> Identity Substitutes in or Returns to the field, apply 2 Damage Up on the said Identity\n  · Heishou - You Adept Heathcliff: On Hit using this unit's Base Skill: Deal 5% of Gluttony damage dealt as Wrath damage\n  · Heishou - Si Rodion: Inflict 1 Rupture On Critical Hit (3 times per turn)\n  · Heishou - You Sinclair: When using a Skill to inflict Rupture Potency or Count, inflict 1 Burn (3 times per turn)\n  · Heishou - Mao Outis: inflict +1 Rupture Count On Hit with Unopposed Attacks (once per turn)\n  · Heishou - Si Gregor: Gain +1 Poise Count when dealing Rupture damage (once per turn)",
       "summary": "",
       "undefined": "-"
     },
@@ -4016,6 +4016,89 @@
       "name": "Golden Shroud",
       "desc": "- Max Stack: 1\n- Defense Level +3\n- Turn End: If this unit was Staggered for the first time in this Encounter, recover from Stagger (excluding forced Stagger; once per Encounter)",
       "summary": ""
+    },
+    {
+      "id": "SnakeHeatMeursault",
+      "name": "Headserpent's Shadowskulk [伯巳暗夜]",
+      "desc": "- Max Stack: 20\n- Offense Level +1 for every 10 Stack\n- Can be gained up to 10 Stacks per turn",
+      "summary": ""
+    },
+    {
+      "id": "SnakePoison",
+      "name": "Snake Venom",
+      "desc": "- Max Stack: 2\n- Clash Power -1\n- Offense Level -1\n- Defense Level -1\n- Turn End: Lose 1 Stack",
+      "summary": ""
+    },
+    {
+      "id": "YesdragonBlood",
+      "name": "Tarnished Bloodtears",
+      "desc": "- Max Stack: 10\n- Take +(Stack)% damage from Base Skills that inflict Rupture Potency or Count\n- Turn End: Lose 1 Stack",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "YesdragonHarpoon",
+      "name": "Flower-burying Wedge - Spring [埋花櫼-春]",
+      "desc": "- Max Stack: 1\n- All Coins on this unit's leftmost Base Attack Skill on the Dashboard become Unbreakable Coins\n- Turn Start: gain 3 Offense Level Up and 3 Defense Level Down\n- Expires upon death or Retreat\n\n- When this unit takes damage that brings its HP below 1, this unit's HP does not drop below 1 for the turn, and it recovers from Stagger due to damage\n- For the rest of the turn, this unit cannot be Staggered or defeated due to damage, and uses the Awakening Skill of the \"Tears of the Tarnished Blood\" E.G.O at the very end of that turn. Remove Flower-burying Wedge - Spring when the Skill ends\n\n- When this unit takes damage that brings its HP below 1 at Turn End, use the Awakening Skill of the \"Tears of the Tarnished Blood\" E.G.O based on this unit's Speed next turn",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "YesdragonEnhance",
+      "name": "Dragon's Claim [龍取]",
+      "desc": "- Max Stack: 2\n- Take -5% damage for every Stack\n\n- If this Identity has both <East> and <Those Who Attend> Trait Keywords,\n  · Base Attack Skills gain Final Power +1\n  · At 2 Stacks, Base Attack Skills deal +20% damage\n\n- If this Identity has both <East> and <Those Who Govern> Trait Keywords,\n  · On Base Attack Skill Use, gain +1 Poise Count\n  · Base Attack Skills gain Final Power +(Stack)\n  · On Skill 3 Use, Final Power +(Stack) for every 2 types of negative effects on the main target (max 4)",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "YesdragonEnhanceHead",
+      "name": "Lonesome Stand - Lord [孑孑單身-君]",
+      "desc": "- Max Stack: 1\n- When this unit takes damage that brings its HP below 1, this unit's HP does not drop below 1 for the turn and recovers from Stagger due to damage (once per Encounter)\n  · For the rest of the turn, this unit cannot be Staggered or defeated due to damage; then, use the Awakening Skill of the \"Tears of the Tarnished Blood\" E.G.O at the very end of that turn\n  · At its Skill End, heal 60% HP, then gain Gathering Rain [積雨]\n  · For Hong Lu, activate as \"Tears of the Tarnished Blood - The End\"; then, at its Skill End, remove Flower-burying Wedge\n  · For Sinclair, at its Skill End, remove Denial\n  · For Ishmael, at its Skill End, remove Flower-burying Wedge - Spring\n  · If this unit has Flower-burying Wedge - Spring or Flower-burying Wedge, this effect takes precedence.\n  · E.G.O activated due to this effect does not consume E.G.O resources.\n\n- Apply the following on the Tears of the Tarnished Blood E.G.O\n  · Deal +30% damage\n  · Before Attack: Deal +10% damage for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, Parts)",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "YesdragonBloodAlly",
+      "name": "Gathering Rain [積雨]",
+      "desc": "- Max Stack: 1\n- On Base Attack Skill Hit, inflict 1 Tarnished Bloodtears (10 times per turn)",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "DrunkAwakeningAlly",
+      "name": "Mental Awakening [Drunken Haze]",
+      "desc": "- Base Attack Skills deal +20% damage on Critical Hit against the main target",
+      "summary": "",
+      "undefined": "-",
+      "flavor": "No matter how the drink makes the world reel, the sight of my daughter falling through the air... haunts me with horrifying clarity."
+    },
+    {
+      "id": "SamjaeGeombeop",
+      "name": "Blade Art of Unrestrained Ripples",
+      "desc": "- Offense Level +2\n- Base Skills deal +(60 / # of Coins)% damage (rounded down)\n- Expires at Turn End",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "SipOfAlcoholAlly",
+      "name": "Swig (眞)",
+      "desc": "- Max Stack: 12\n- When this effect's Stack increases, gain +1 Poise Count\n- Combat End: Gain +(Stack / 2) Poise Count (max 4, rounded down)\n- Turn End: Gain (Stack / 2) Haste next turn (max 3, rounded down)\n- Turn End: Heal 1% HP for every Stack (max 8%)",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "Paju",
+      "name": "Ruinpour",
+      "desc": "- Take +10% damage from Rupture\n- Take +10% damage from Rupture IDs or Poise IDs\n- Expires at Turn End",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "Hoegwangbanjo",
+      "name": "Unrestrained Ripples [浪浪]",
+      "desc": "- When using \"Plastered Sleep, Unrestrained Ripples\", this unit's HP cannot drop below 10 until the said Skill's Attack End",
+      "summary": "",
+      "undefined": "-"
     }
   ]
 }

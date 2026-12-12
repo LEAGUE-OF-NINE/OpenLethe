@@ -6,11 +6,12 @@
       "pass": {
         "eventId": 58,
         "weeklyExpLimitChanceId": 10022,
-        "rewardLock": { "fromLevel": 11, "visibleLevels": [15, 20] }
+        "rewardLock": { "fromLevel": 61, "visibleLevels": [] },
+        "missionCountFromDate": "2026-12-03T01:00:00.000Z"
       },
       "universalShard": { "gainPerShard": 1 },
       "replaceShardRefund": { "rate": 0.6, "whenSyncKept": true },
-      "startPersonalitySelect": { "autoSelectChanceId": 10023 },
+      "startPersonalitySelect": { "autoSelectChanceId": 10023, "egoSelectChanceId": 10024 },
       "uiConfig": {
         "entranceConditionTextKey": "mirrordungeon_theme_pack_blocked_short_110",
         "passBannerImages": [
@@ -1259,6 +1260,22 @@
             "minimumQueuedSkills": 1,
             "maximumQueuedTier": 3
           }
+        },
+        {
+          "personalityId": 10516,
+          "condition": "ResourceTiming",
+          "displayTextKey": "limtochess_defense_identity_condition_10516",
+          "timing": {
+            "skillId": 1051604,
+            "buffKeyword": "SnakeStance",
+            "useTurn": false,
+            "threshold": 1,
+            "reduceResource": false,
+            "requiresIncoming": false,
+            "cycleInterval": 1,
+            "minimumQueuedSkills": 1,
+            "maximumQueuedTier": 1
+          }
         }
       ],
       "battleRewardList": [
@@ -1304,6 +1321,15 @@
             { "type": "UNIVERSAL_SHARD", "pack": { "kind": "SINNER", "minGrade": 5, "maxGrade": 6 } },
             { "type": "GIFT_ENHANCE", "amount": 1 }
           ]
+        },
+        {
+          "section": 5,
+          "reserveRoll": 1,
+          "optionList": [
+            { "type": "SYNC_UP", "targetCount": 1, "pack": { "kind": "RANDOM", "minGrade": 4, "maxGrade": 6 } },
+            { "type": "UNIVERSAL_SHARD", "pack": { "kind": "SINNER", "minGrade": 5, "maxGrade": 6 } },
+            { "type": "GIFT_ENHANCE", "amount": 1 }
+          ]
         }
       ],
       "sectionClearRewardList": [
@@ -1316,14 +1342,15 @@
       ],
       "temptationList": [
         {
-          "type": "DEFAULT", "sections": [1, 2, 3, 4, 5], "maxPerSection": 1, "egoCount": 1,
+          "type": "DEFAULT", "sections": [1, 2, 3, 4, 5, 6], "maxPerSection": 1, "egoCount": 1,
           "slotList": [
             {
               "kind": "EMPTY_SINNER", "rollCost": 2,
               "costWeightList": [
                 { "section": 3, "costs": [4, 5, 6], "weights": [25, 50, 25] },
                 { "section": 4, "costs": [4, 5, 6], "weights": [15, 50, 35] },
-                { "section": 5, "costs": [4, 5, 6], "weights": [5, 50, 45] }
+                { "section": 5, "costs": [4, 5, 6], "weights": [5, 50, 45] },
+                { "section": 6, "costs": [4, 5, 6], "weights": [5, 50, 45] }
               ]
             },
             {
@@ -1331,7 +1358,8 @@
               "costWeightList": [
                 { "section": 3, "costs": [4, 5, 6], "weights": [40, 45, 15] },
                 { "section": 4, "costs": [4, 5, 6], "weights": [30, 50, 20] },
-                { "section": 5, "costs": [4, 5, 6], "weights": [20, 55, 25] }
+                { "section": 5, "costs": [4, 5, 6], "weights": [20, 55, 25] },
+                { "section": 6, "costs": [4, 5, 6], "weights": [20, 55, 25] }
               ]
             },
             {
@@ -1339,7 +1367,8 @@
               "costWeightList": [
                 { "section": 3, "costs": [2, 3, 4, 5, 6], "weights": [25, 40, 25, 8, 2] },
                 { "section": 4, "costs": [2, 3, 4, 5, 6], "weights": [20, 35, 30, 12, 3] },
-                { "section": 5, "costs": [2, 3, 4, 5, 6], "weights": [15, 30, 35, 15, 5] }
+                { "section": 5, "costs": [2, 3, 4, 5, 6], "weights": [15, 30, 35, 15, 5] },
+                { "section": 6, "costs": [2, 3, 4, 5, 6], "weights": [15, 30, 35, 15, 5] }
               ]
             }
           ]
@@ -1389,7 +1418,7 @@
           "kind": "deck",
           "number": 2,
           "minSection": 2,
-          "maxSection": 5,
+          "maxSection": 6,
           "optionList": [
             { "id": 21, "label": "A", "effect": "SyncUpPick", "count": 1, "hardshipTier": 2 },
             { "id": 22, "label": "B", "effect": "SyncUpRandom", "count": 2, "hardshipTier": 3 }
@@ -1414,6 +1443,7 @@
           "number": 4,
           "minSection": 1,
           "maxSection": 3,
+          "sections": [1, 2, 3, 6],
           "optionList": [
             { "id": 41, "label": "A", "effect": "PackRandom", "grade": 4, "hardshipTier": 2 },
             { "id": 42, "label": "B", "effect": "PackKeyword", "candidates": 3, "grade": 4, "hardshipTier": 3 }
@@ -1428,7 +1458,8 @@
           "maxSection": 4,
           "optionList": [
             { "id": 51, "label": "A", "effect": "SwapAffiliationRandom", "count": 2, "amount": 50, "hardshipTier": 3 },
-            { "id": 52, "label": "B", "effect": "SwapAffiliationPick", "candidates": 5, "amount": 50, "hardshipTier": 3 }
+            { "id": 52, "label": "B", "effect": "SwapAffiliationPick", "candidates": 5, "amount": 50, "hardshipTier": 3 },
+            { "id": 53, "label": "C", "effect": "EgoSinnerPick", "candidates": 4, "hardshipTier": 2 }
           ]
         },
         {
@@ -1449,10 +1480,11 @@
           "kind": "deck",
           "number": 7,
           "minSection": 3,
-          "maxSection": 5,
+          "maxSection": 6,
           "optionList": [
             { "id": 71, "label": "A", "effect": "EgoPick", "candidates": 5, "hardshipTier": 1 },
-            { "id": 72, "label": "B", "effect": "EgoKeywordPick", "count": 3, "candidates": 5, "hardshipTier": 2 }
+            { "id": 72, "label": "B", "effect": "EgoKeywordPick", "count": 3, "candidates": 5, "hardshipTier": 2 },
+            { "id": 73, "label": "C", "effect": "EgoAnySinnerPick", "candidates": 3, "hardshipTier": 1 }
           ]
         },
         {
@@ -1461,7 +1493,7 @@
           "kind": "deck",
           "number": 8,
           "minSection": 5,
-          "maxSection": 5,
+          "maxSection": 6,
           "optionList": [
             { "id": 81, "label": "A", "effect": "RerollToGeneric", "ratio": 1, "hardshipTier": 4 },
             { "id": 82, "label": "B", "effect": "SyncUpPick", "sync": 4, "hardshipTier": 4 },
@@ -1494,18 +1526,21 @@
           "requiresUnlockedStage": 2,
           "optionList": [
             { "id": 2021, "label": "a", "effect": "FinalBoss", "finalBossKey": "BLACKCLOUD", "segmentBossKey": "JUN", "segmentBossSegment": 4 },
+            { "id": 2022, "label": "b", "effect": "BossStageUnlock", "unlockStage": 3, "requiredBossClears": ["BLACKCLOUD"] },
             { "id": 2023, "label": "c", "effect": "BossDecline" }
           ]
         },
         {
           "id": 203,
+          "illustId":"s1c8",
           "kind": "boss",
           "bossStage": 3,
-          "minSection": 4,
-          "maxSection": 4,
+          "minSection": 5,
+          "maxSection": 5,
           "requiresUnlockedStage": 3,
           "optionList": [
-            { "id": 2031, "label": "a", "effect": "FinalBoss", "finalBossKey": "LERUSE", "segmentSetPoolKey": "LERUSE", "segmentSetPoolSegment": 5 }
+            { "id": 2031, "label": "a", "effect": "FinalBoss", "finalBossKey": "LERUSE", "segmentSetPoolKey": "LERUSE", "segmentSetPoolSegment": 6 },
+            { "id": 2032, "label": "b", "effect": "BossDecline" }
           ]
         }
       ],
@@ -1515,7 +1550,7 @@
         { "key": "CLEANERS", "enemySetId": "F5B82", "isDefault": false, "segmentSetIds": [] },
         { "key": "ALLEY", "enemySetId": "F5B83", "isDefault": false, "segmentSetIds": [] },
         { "key": "BLACKCLOUD", "enemySetId": "F5B84", "isDefault": false, "segmentSetIds": [] },
-        { "key": "LERUSE", "enemySetId": "F5B85", "isDefault": false, "segmentSetIds": ["F5E51", "F5N28"] }
+        { "key": "LERUSE", "enemySetId": "F5B85", "isDefault": false, "segmentSetIds": ["F5E51", "F5N28"], "segment": 6 }
       ],
       "eliteEffectList": [
         { "id": "brawler", "nameKey": "limtochess_elite_fx_brawler", "descKey": "limtochess_elite_fx_brawler_desc", "minSegment": 1, "maxSegment": 2,
@@ -1526,24 +1561,24 @@
           "tiers": [ { "segment": 1, "damagePct": 10 }, { "segment": 2, "damagePct": 20 }, { "segment": 3, "damagePct": 30 } ] },
         { "id": "firststrike", "nameKey": "limtochess_elite_fx_firststrike", "descKey": "limtochess_elite_fx_firststrike_desc", "minSegment": 1, "maxSegment": 4,
           "tiers": [ { "segment": 1, "turns": 2, "damagePct": 15 }, { "segment": 2, "turns": 2, "damagePct": 30 }, { "segment": 3, "turns": 3, "damagePct": 30 }, { "segment": 4, "turns": 3, "damagePct": 50 } ] },
-        { "id": "tough", "nameKey": "limtochess_elite_fx_tough", "descKey": "limtochess_elite_fx_tough_desc", "minSegment": 1, "maxSegment": 5,
-          "tiers": [ { "segment": 1, "hpPct": 10 }, { "segment": 2, "hpPct": 20 }, { "segment": 3, "hpPct": 30 }, { "segment": 4, "hpPct": 50 }, { "segment": 5, "hpPct": 80 } ] },
-        { "id": "struggle", "nameKey": "limtochess_elite_fx_struggle", "descKey": "limtochess_elite_fx_struggle_desc", "minSegment": 3, "maxSegment": 5,
-          "tiers": [ { "segment": 3, "hpRatioPct": 50, "dmgUpStack": 2, "agility": 1 }, { "segment": 4, "hpRatioPct": 50, "dmgUpStack": 3, "agility": 2 }, { "segment": 5, "hpRatioPct": 50, "dmgUpStack": 5, "agility": 3 } ] },
-        { "id": "boss", "nameKey": "limtochess_elite_fx_boss", "descKey": "limtochess_elite_fx_boss_desc", "minSegment": 3, "maxSegment": 5, "needsTwoEnemies": true,
-          "tiers": [ { "segment": 3, "hpPct": 20, "damagePct": 15 }, { "segment": 4, "hpPct": 30, "damagePct": 25 }, { "segment": 5, "hpPct": 50, "damagePct": 40 } ] },
-        { "id": "brawl", "nameKey": "limtochess_elite_fx_brawl", "descKey": "limtochess_elite_fx_brawl_desc", "minSegment": 3, "maxSegment": 5,
-          "tiers": [ { "segment": 3, "damagePct": 20, "takeDamagePct": 10 }, { "segment": 4, "damagePct": 30, "takeDamagePct": 15 }, { "segment": 5, "damagePct": 50, "takeDamagePct": 20 } ] },
-        { "id": "loyalty", "nameKey": "limtochess_elite_fx_loyalty", "descKey": "limtochess_elite_fx_loyalty_desc", "minSegment": 4, "maxSegment": 5, "needsTwoEnemies": true,
-          "tiers": [ { "segment": 4, "atkLevel": 3 }, { "segment": 5, "atkLevel": 6 } ] },
-        { "id": "interest", "nameKey": "limtochess_elite_fx_interest", "descKey": "limtochess_elite_fx_interest_desc", "minSegment": 4, "maxSegment": 5,
-          "tiers": [ { "segment": 4, "atkLevel": 2, "atkLevelStep": 1, "atkLevelMax": 8 }, { "segment": 5, "atkLevel": 4, "atkLevelStep": 2, "atkLevelMax": 16 } ] },
-        { "id": "companion", "nameKey": "limtochess_elite_fx_companion", "descKey": "limtochess_elite_fx_companion_desc", "minSegment": 5, "maxSegment": 5,
-          "tiers": [ { "segment": 5, "takeDamagePct": 20, "reflectPct": 40 } ] },
-        { "id": "intimidate", "nameKey": "limtochess_elite_fx_intimidate", "descKey": "limtochess_elite_fx_intimidate_desc", "minSegment": 5, "maxSegment": 5, "needsEnemyMp": true,
-          "tiers": [ { "segment": 5, "mpLossMultiplier": 2 } ] },
-        { "id": "backer", "nameKey": "limtochess_elite_fx_backer", "descKey": "limtochess_elite_fx_backer_desc", "minSegment": 5, "maxSegment": 5, "needsRefill": true, "needsEnemyMp": true,
-          "tiers": [ { "segment": 5, "mpRecover": 20, "agility": 2, "coinPower": 1 } ] }
+        { "id": "tough", "nameKey": "limtochess_elite_fx_tough", "descKey": "limtochess_elite_fx_tough_desc", "minSegment": 1, "maxSegment": 6,
+          "tiers": [ { "segment": 1, "hpPct": 10 }, { "segment": 2, "hpPct": 20 }, { "segment": 3, "hpPct": 30 }, { "segment": 4, "hpPct": 50 }, { "segment": 5, "hpPct": 80 }, { "segment": 6, "hpPct": 80 } ] },
+        { "id": "struggle", "nameKey": "limtochess_elite_fx_struggle", "descKey": "limtochess_elite_fx_struggle_desc", "minSegment": 3, "maxSegment": 6,
+          "tiers": [ { "segment": 3, "hpRatioPct": 50, "dmgUpStack": 2, "agility": 1 }, { "segment": 4, "hpRatioPct": 50, "dmgUpStack": 3, "agility": 2 }, { "segment": 5, "hpRatioPct": 50, "dmgUpStack": 5, "agility": 3 }, { "segment": 6, "hpRatioPct": 50, "dmgUpStack": 5, "agility": 3 } ] },
+        { "id": "boss", "nameKey": "limtochess_elite_fx_boss", "descKey": "limtochess_elite_fx_boss_desc", "minSegment": 3, "maxSegment": 6, "needsTwoEnemies": true,
+          "tiers": [ { "segment": 3, "hpPct": 20, "damagePct": 15 }, { "segment": 4, "hpPct": 30, "damagePct": 25 }, { "segment": 5, "hpPct": 50, "damagePct": 40 }, { "segment": 6, "hpPct": 50, "damagePct": 40 } ] },
+        { "id": "brawl", "nameKey": "limtochess_elite_fx_brawl", "descKey": "limtochess_elite_fx_brawl_desc", "minSegment": 3, "maxSegment": 6,
+          "tiers": [ { "segment": 3, "damagePct": 20, "takeDamagePct": 10 }, { "segment": 4, "damagePct": 30, "takeDamagePct": 15 }, { "segment": 5, "damagePct": 50, "takeDamagePct": 20 }, { "segment": 6, "damagePct": 50, "takeDamagePct": 20 } ] },
+        { "id": "loyalty", "nameKey": "limtochess_elite_fx_loyalty", "descKey": "limtochess_elite_fx_loyalty_desc", "minSegment": 4, "maxSegment": 6, "needsTwoEnemies": true,
+          "tiers": [ { "segment": 4, "atkLevel": 3 }, { "segment": 5, "atkLevel": 6 }, { "segment": 6, "atkLevel": 6 } ] },
+        { "id": "interest", "nameKey": "limtochess_elite_fx_interest", "descKey": "limtochess_elite_fx_interest_desc", "minSegment": 4, "maxSegment": 6,
+          "tiers": [ { "segment": 4, "atkLevel": 2, "atkLevelStep": 1, "atkLevelMax": 8 }, { "segment": 5, "atkLevel": 4, "atkLevelStep": 2, "atkLevelMax": 16 }, { "segment": 6, "atkLevel": 4, "atkLevelStep": 2, "atkLevelMax": 16 } ] },
+        { "id": "companion", "nameKey": "limtochess_elite_fx_companion", "descKey": "limtochess_elite_fx_companion_desc", "minSegment": 5, "maxSegment": 6,
+          "tiers": [ { "segment": 5, "takeDamagePct": 20, "reflectPct": 40 }, { "segment": 6, "takeDamagePct": 20, "reflectPct": 40 } ] },
+        { "id": "intimidate", "nameKey": "limtochess_elite_fx_intimidate", "descKey": "limtochess_elite_fx_intimidate_desc", "minSegment": 5, "maxSegment": 6, "needsEnemyMp": true,
+          "tiers": [ { "segment": 5, "mpLossMultiplier": 2 }, { "segment": 6, "mpLossMultiplier": 2 } ] },
+        { "id": "backer", "nameKey": "limtochess_elite_fx_backer", "descKey": "limtochess_elite_fx_backer_desc", "minSegment": 5, "maxSegment": 6, "needsRefill": true, "needsEnemyMp": true,
+          "tiers": [ { "segment": 5, "mpRecover": 20, "agility": 2, "coinPower": 1 }, { "segment": 6, "mpRecover": 20, "agility": 2, "coinPower": 1 } ] }
       ],
       "rollPenaltyList": [
         { "segment": 1, "pool": [
@@ -1559,6 +1594,9 @@
           { "id": "level", "min": 4, "max": 4, "bossOnly": false }
         ] },
         { "segment": 5, "pool": [
+          { "id": "level", "min": 5, "max": 5, "bossOnly": false }
+        ] },
+        { "segment": 6, "pool": [
           { "id": "level", "min": 5, "max": 5, "bossOnly": false }
         ] }
       ],

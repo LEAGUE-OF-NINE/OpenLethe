@@ -7052,6 +7052,295 @@
           }
         ]
       }
+    },
+    {
+      "id": 1130,
+      "desc": "절차탁춘 BokGak",
+      "unlockCondition": {
+      },
+      "relatedEventId": 60,
+      "exceptionConditions": [
+        {
+          "dungeonIdx": 1,
+          "selectableFloors": [
+            4
+          ]
+        },
+        {
+          "dungeonIdx": 2
+        }
+      ],
+      "mapGenOption": {
+        "bossPool": [
+          2081102
+        ],
+        "battlePool": [
+          2081101
+        ],
+        "abBattlePool": [],
+        "hardBattlePool": [],
+        "hardAbBattlePool": [],
+        "eventPool": [
+        ],
+        "specialEventPool": [
+          971068,
+          971069,
+          971070,
+          971071,
+          971072,
+          971073,
+          
+          971126,
+          971127,
+          971128,
+          971129,
+          971130
+        ],
+        "specialEventProb" : 1
+      },
+      "egoGiftPool": [
+        9001,
+        9003,
+        9005,
+        9008,
+        9009,
+        9012,
+        9013,
+        9016,
+        9018,
+        9019,
+        9020,
+        9023,
+        9024,
+        9027,
+        9029,
+        9030,
+        9031,
+        9032,
+        9033,
+        9034,
+        9041,
+        9042,
+        9043,
+        9044,
+        9045,
+        9046,
+        9047,
+        9048,
+        9049,
+        9050,
+        9051,
+        9052,
+        9053,
+        9054,
+        9055,
+        9056,
+        9057,
+        9058,
+        9059,
+        9060,
+        9061,
+        9062,
+        9063,
+        9064,
+        9065,
+        9066,
+        9067,
+        9068,
+        9069,
+        9070,
+        9071,
+        9072,
+        9073,
+        9074,
+        9075,
+        9076,
+        9077,
+        9078,
+        9079,
+        9080,
+        9081,
+        9082,
+        9083,
+        9084,
+        9085,
+        9086,
+        9087,
+        9089,
+        9091,
+        9093,
+        9095,
+        9097,
+        9099,
+
+        9819,
+        9820,
+        9821,
+        9822,
+        9823,
+        9824,
+        9826,
+
+        9308,
+        9309,
+        9310,
+        9311,
+        9312
+      ],
+      "specificEgoGiftPool": [
+        9819,
+        9820,
+        9821,
+        9822,
+        9823,
+        9824,
+        9826,
+        
+        9308,
+        9309,
+        9310,
+        9311,
+        9312
+      ],
+      "mapGenSequence": [
+        {
+          "type": "CREATE_FIXED_FLOOR",
+          "numberList": [
+            4,
+            3,
+            1
+          ],
+          "nodeList": [
+            {
+              "sector": 0,
+              "idx": 0,
+              "encounterType": 0,
+              "encounterId": 0,
+              "connectedNextNodeIdxList": [0]
+            },
+            {
+              "sector": 1,
+              "idx": 0,
+              "encounterType": 3,
+              "encounterId": 0,
+              "connectedNextNodeIdxList": [0]
+            },
+            {
+              "sector": 2,
+              "idx": 0,
+              "encounterType": 3,
+              "encounterId": 0,
+              "connectedNextNodeIdxList": [0]
+            },
+            {
+              "sector": 3,
+              "idx": 0,
+              "encounterType": 2,
+              "encounterId": 2081101,
+              "connectedNextNodeIdxList": [0]
+            },
+            {
+              "sector": 4,
+              "idx": 0,
+              "encounterType": 10,
+              "encounterId": 0,
+              "connectedNextNodeIdxList": [0]
+            },
+            {
+              "sector": 5,
+              "idx": 0,
+              "encounterType": 6,
+              "encounterId": 2081102,
+              "connectedNextNodeIdxList": []
+            }
+          ]
+        },
+        {
+          "type": "FILL_EMPTY_EVENT",
+          "numberList": [
+            971068,
+            971069,
+            971070,
+            971071,
+            971072,
+            971073,
+            
+            971126,
+            971127,
+            971128,
+            971129,
+            971130
+          ]
+        }
+      ],
+      "uiConfigs": {
+        "nodeSettings": {
+          "defaultHoverSprite": "Sprites/MainUI_XichunMaker_07.png[MainUI_XichunMaker_07_1]",
+          "warningHoverSprite": "Sprites/MainUI_XichunMaker_07.png[MainUI_XichunMaker_07_5]",
+          "bossHoverSprite": "Sprites/MainUI_XichunMaker_07.png[MainUI_XichunMaker_07_8]",
+          "warningFrame": "Sprites/MainUI_XichunMaker_07.png[MainUI_XichunMaker_07_6]",
+          "backgroundPrefab": "MirrorDungeon/Background/XiChunMaker.prefab",
+          "all": {
+            "status": {
+              "normal": {"spriteId":"Sprites/MainUI_XichunMaker_07.png[MainUI_XichunMaker_07_0]"},
+              "current": {"spriteId":"Sprites/MainUI_XichunMaker_07.png[MainUI_XichunMaker_07_0]"},
+              "passed": {"spriteId":"Sprites/MainUI_XichunMaker_07.png[MainUI_XichunMaker_07_0]"},
+              "notAvailable": {"spriteId":"Sprites/MainUI_XichunMaker_07.png[MainUI_XichunMaker_07_3]"},
+              "currentCleared": {"spriteId":"Sprites/MainUI_XichunMaker_07.png[MainUI_XichunMaker_07_2]"},
+              "nextPassable": {"spriteId":"Sprites/MainUI_XichunMaker_07.png[MainUI_XichunMaker_07_0]"}
+            }
+          },
+          "battle": {
+            "icon": "Sprites/MainUI_XichunMaker_07.png[MainUI_XichunMaker_07_10]"
+          },
+          "hardBattle": {
+            "icon": "Sprites/MainUI_XichunMaker_07.png[MainUI_XichunMaker_07_11]",
+            "status": {
+              "normal": {"spriteId":"Sprites/MainUI_XichunMaker_07.png[MainUI_XichunMaker_07_4]"},
+              "current": {"spriteId":"Sprites/MainUI_XichunMaker_07.png[MainUI_XichunMaker_07_4]"},
+              "passed": {"spriteId":"Sprites/MainUI_XichunMaker_07.png[MainUI_XichunMaker_07_4]"},
+              "notAvailable": {"spriteId":"Sprites/MainUI_XichunMaker_07.png[MainUI_XichunMaker_07_4]"},
+              "currentCleared": {"spriteId":"Sprites/MainUI_XichunMaker_07.png[MainUI_XichunMaker_07_4]"},
+              "nextPassable": {"spriteId":"Sprites/MainUI_XichunMaker_07.png[MainUI_XichunMaker_07_4]"}
+            }
+          },
+          "boss": {
+            "icon": "Sprites/MainUI_XichunMaker_07.png[MainUI_XichunMaker_07_12]",
+            "status": {
+              "normal": {"spriteId":"Sprites/MainUI_XichunMaker_07.png[MainUI_XichunMaker_07_7]"},
+              "current": {"spriteId":"Sprites/MainUI_XichunMaker_07.png[MainUI_XichunMaker_07_7]"},
+              "passed": {"spriteId":"Sprites/MainUI_XichunMaker_07.png[MainUI_XichunMaker_07_9]"},
+              "notAvailable": {"spriteId":"Sprites/MainUI_XichunMaker_07.png[MainUI_XichunMaker_07_9]"},
+              "currentCleared": {"spriteId":"Sprites/MainUI_XichunMaker_07.png[MainUI_XichunMaker_07_9]"},
+              "nextPassable": {"spriteId":"Sprites/MainUI_XichunMaker_07.png[MainUI_XichunMaker_07_7]"}
+            }
+          }
+        },
+        "showBossIds": [
+          1247
+        ],
+        "packSpriteId": "Canto_XiChunMaker_BokGak",
+        "textColor": "c92f32",
+        "isHideLogo": true,
+        "attackType": "PENETRATE",
+        "mapOptions": [
+          {
+            "key": "SetColor_Basic",
+            "value": "fa5b5c"
+          },
+          {
+            "key": "SetColor_Cleared",
+            "value": "800c0d"
+          },
+          {
+            "key": "Theme_CULTIVATION"
+          },
+          {
+            "key": "MirrorDungeon4_Base"
+          }
+        ]
+      },
+      "difficulty": "DIFFICULT"
     }
   ]
 }

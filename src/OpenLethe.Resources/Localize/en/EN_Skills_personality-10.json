@@ -3574,6 +3574,418 @@
           ]
         }
       ]
+    },
+    {
+      "id": 1101801,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Frontal Swirl [前旋斬]",
+          "desc": "When this Skill is Discarded from the leftmost Slot, gain 2 [Breath] and 3 [SipOfAlcoholAlly] (once per turn)\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n[WhenUse] Gain +1 [Breath] Count",
+          "coinlist": [
+            {},
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gain 2 [Breath]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Frontal Swirl [前旋斬]",
+          "desc": "When this Skill is Discarded from the leftmost Slot, gain 2 [Breath] and 3 [SipOfAlcoholAlly] (once per turn)\n<style=\"highlight\">If this unit's Speed is faster than the target's by 2 or more, Coin Power +1</style>\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n[WhenUse] Gain +1 [Breath] Count",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Inflict +1 [Burst] Count</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "<style=\"highlight\">[OnStartCoin] Deal +([Breath] Potency on self x [Breath] Count on self)% damage (max 10%)</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gain 2 [Breath]<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Frontal Swirl [前旋斬]",
+          "desc": "When this Skill is Discarded from the leftmost Slot, gain 2 [Breath] and 3 [SipOfAlcoholAlly] (once per turn)\nIf this unit's Speed is faster than the target's by 2 or more, Coin Power +1\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n<style=\"highlight\">[WhenUse] Final Power +1 for every 4 ([Breath] Potency on self + [Burst] Potency on target) (max 3)</style>\n[WhenUse] Gain +1 [Breath] Count",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict <style=\"highlight\">+2</style> [Burst] Count"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnStartCoin] Deal +([Breath] Potency on self x [Breath] Count on self)% damage (max <style=\"highlight\">20%</style>)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gain 2 [Breath]<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101802,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Drunklaim [取]",
+          "desc": "When this Skill is Discarded from the leftmost Slot, gain 4 [SipOfAlcoholAlly]; and gain 1 [Agility] next turn (once per turn)\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n[WhenUse] Gain 2 [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict +1 [Burst] Count"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gain 1 [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict 1 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] At 4+ [SipOfAlcoholAlly], Reuse this Coin (once per Skill)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Drunklaim [取]",
+          "desc": "When this Skill is Discarded from the leftmost Slot, gain 4 [SipOfAlcoholAlly]; and gain 1 [Agility] next turn (once per turn)\n<style=\"highlight\">If this unit's Speed is higher than the target's, Clash Power +(Speed difference) (max 4)</style>\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n[WhenUse] Gain 2 [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict +1 [Burst] Count"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gain <style=\"highlight\">2</style> [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict 1 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] At 4+ [SipOfAlcoholAlly], Reuse this Coin (once per Skill)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Drunklaim [取]",
+          "desc": "When this Skill is Discarded from the leftmost Slot, gain 4 [SipOfAlcoholAlly]; and gain 1 [Agility] next turn (once per turn)\nIf this unit's Speed is higher than the target's, Clash Power +(Speed difference) (max 4)\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n<style=\"highlight\">[WhenUse] At 6+ ([Breath] Potency on self + [Burst] Potency on target), Coin Power +1</style>\n[WhenUse] Gain 2 [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict <style=\"highlight\">+2</style> [Burst] Count"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gain 2 [Breath]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict 1 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] At 4+ [SipOfAlcoholAlly], Reuse this Coin (once per Skill)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101803,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "True Decapitation Deathblow [眞鎭終斬]",
+          "desc": "When this Skill is Discarded from the leftmost Slot, gain 2 [ResultEnhancement] and 6 [SipOfAlcoholAlly] (once per turn)\nIf this unit's Speed is higher than the target's by 2 or more, Coin Power +1\n\n[TurnStartBattle] If no Skill Slot has \"Plastered Sleep, Unrestrained Ripples\" and this unit has both [Hoegwangbanjo] and [DrunkAwakeningAlly], replace this Skill with \"Plastered Sleep, Unrestrained Ripples\" (once per turn; prioritizes the Skill on the leftmost Slot's bottom row on the Dashboard)\n[BeforeUse] If this unit has [DrunkAwakeningAlly], use \"Ultimate True Decapitation Deathblow\" instead (once per turn)\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n[WhenUse] At 6+ ([Breath] Potency on self + [Burst] Potency on target), Coin Power +1\n[WhenUse] If this unit has [SamjaeGeombeop], Final Power +1 and convert all Coins into [SuperCoin]s\n[WhenUse] Gain 3 [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict +1 [Burst] Count"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict +1 [Burst] Count"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Deal +30% damage"
+                },
+                {
+                  "desc": "[OnStartCoin] Deal +([Breath] Potency on self x [Breath] Count on self)% damage (max 60%)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gain 2 [Breath]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Deal Pride damage equal to 10% of this Coin's final damage"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "True Decapitation Deathblow [眞鎭終斬]",
+          "desc": "When this Skill is Discarded from the leftmost Slot, gain 2 [ResultEnhancement] and 6 [SipOfAlcoholAlly] (once per turn)\nIf this unit's Speed is higher than the target's by 2 or more, Coin Power +1\n\n[TurnStartBattle] If no Skill Slot has \"Plastered Sleep, Unrestrained Ripples\" and this unit has both [Hoegwangbanjo] and [DrunkAwakeningAlly], replace this Skill with \"Plastered Sleep, Unrestrained Ripples\" (once per turn; prioritizes the Skill on the leftmost Slot's bottom row on the Dashboard)\n[BeforeUse] If this unit has [DrunkAwakeningAlly], use \"Ultimate True Decapitation Deathblow\" instead (once per turn)\n\n[WhenUse] [Discard] the other Skill in the same Skill Slot\n<style=\"highlight\">[WhenUse] Coin Power +1 for every 6 ([Breath] Potency on self + [Burst] Potency on target) (max 2)</style>\n[WhenUse] If this unit has [SamjaeGeombeop], Final Power +1 and convert all Coins into [SuperCoin]s\n[WhenUse] Gain 3 [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict <style=\"highlight\">+2</style> [Burst] Count"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflict +1 [Burst] Count"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Deal +<style=\"highlight\">40</style>% damage"
+                },
+                {
+                  "desc": "[OnStartCoin] Deal +([Breath] Potency on self x [Breath] Count on self)% damage (max <style=\"highlight\">100%</style>)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gain 2 [Breath]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Deal Pride damage equal to <style=\"highlight\">20</style>% of this Coin's final damage"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101804,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Drunken Shadowwalking [醉影步]",
+          "desc": "[StartBattle] [Discard] the other Skill in the same Skill Slot\n\n[OnSucceedEvade] Gain 1 [Agility] next turn (once per turn)\n\n[OnBattleEnd] Consume [SamjaeGeombeop] to heal 8 SP (once per turn)\n- If this unit was already at max SP when healing SP due to this effect, gain 1 [SlashResultUp] next turn",
+          "coinlist": [
+            {}
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Drunken Shadowwalking [醉影步]",
+          "desc": "<style=\"highlight\">If this unit's Speed is faster than the attacker's by 2 or more, Coin Power +1</style>\n[StartBattle] [Discard] the other Skill in the same Skill Slot\n\n[OnSucceedEvade] Gain 1 [Agility] next turn (once per turn)\n\n[OnBattleEnd] Consume [SamjaeGeombeop] to heal 8 SP (once per turn)\n- If this unit was already at max SP when healing SP due to this effect, gain 1 [SlashResultUp] next turn",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101805,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Ultimate True Decapitation Deathblow [眞-眞鎭終斬]",
+          "desc": "External effects cannot trigger this Skill to be Reused\n\n[WhenUse] Final Power +1 for every 6 ([Breath] Potency on self + [Burst] Potency on all targets of this attack) (max 2)\n[WhenUse] Deal +50% damage to the main target for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts)\n[WhenUse] Gain 4 [Breath]\n\n[EndSkill] Consume all [Agility], [SamjaeGeombeop], and [DrunkAwakeningAlly]\n[EndSkill] Gain [Hoegwangbanjo] (once per Encounter)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnStartCoin] If this unit has:\n- [Agility]: Deal +([Agility] on self x 20)% damage to the main target (max 60%)\n- [SamjaeGeombeop]: This Coin gains Final Power +3\n- [DrunkAwakeningAlly]: +0.3 to the main target's Slash Resist. until Attack End",
+                  "summary": "[OnStartCoin] If this unit has [Agility], [SamjaeGeombeop], and [DrunkAwakeningAlly], deal more damage, gain Final Power, and weaken the main target against Slash, respectively"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict 5 [Burst] and +3 [Burst] Count"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Deal Pride damage equal to 10% of this Coin's final damage"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Ultimate True Decapitation Deathblow [眞-眞鎭終斬]",
+          "desc": "External effects cannot trigger this Skill to be Reused\n\n[WhenUse] Final Power +1 for every 6 ([Breath] Potency on self + [Burst] Potency on all targets of this attack) (max <style=\"highlight\">4</style>)\n[WhenUse] Deal +50% damage to the main target for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts)\n[WhenUse] Gain 4 [Breath]\n\n[EndSkill] Consume all [Agility], [SamjaeGeombeop], and [DrunkAwakeningAlly]\n[EndSkill] Gain [Hoegwangbanjo] (once per Encounter)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnStartCoin] If this unit has:\n- [Agility]: Deal +([Agility] on self x <style=\"highlight\">30</style>)% damage to the main target (max 60%)\n- [SamjaeGeombeop]: This Coin gains Final Power +<style=\"highlight\">4</style>\n- [DrunkAwakeningAlly]: +<style=\"highlight\">0.5</style> to the main target's Slash Resist. until Attack End",
+                  "summary": "[OnStartCoin] If this unit has [Agility], [SamjaeGeombeop], and [DrunkAwakeningAlly], deal more damage, gain Final Power, and weaken the main target against Slash, respectively"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict 5 [Burst] and +3 [Burst] Count"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Deal Pride damage equal to <style=\"highlight\">20</style>% of this Coin's final damage"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1101806,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Plastered Sleep, Unrestrained Ripples [醉睡浪浪]",
+          "desc": "This Skill cannot be affected by [Discard]\n\n[BeforeUse] If this unit does not have [DrunkAwakeningAlly], replace this Skill with \"True Decapitation Deathblow\"\n\n[WhenUse] Clash Power +(# of types of negative effects on the main target / 2) (max 2)\n[WhenUse] Coin Power +1 for every 6 ([Breath] Potency on self + [Burst] Potency on all targets of this attack) (max 3)\n[WhenUse] Deal +20% damage to the main target for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts)\n[WhenUse] Gain 6 [Breath]\n[WhenUse] Gain 1 [Agility] next turn\n\n[EndSkill] Consume all [Hoegwangbanjo] and [DrunkAwakeningAlly]",
+          "flavor": "The Drunken Palm's secret art and crowning technique. Only two souls in the City are said to have inherited it.",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict +3 [Burst] Count"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict 5 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnStartCoin]\n- Deal +40% damage to the main target\n- This Coin gains Final Power +3\n- +0.3 to the main target's Slash Resist. until Attack End"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Deal Pride damage equal to 10% of this Coin's final damage"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict 1 [Vulnerable] next turn"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Plastered Sleep, Unrestrained Ripples [醉睡浪浪]",
+          "desc": "This Skill cannot be affected by [Discard]\n\n[BeforeUse] If this unit does not have [DrunkAwakeningAlly], replace this Skill with \"True Decapitation Deathblow\"\n\n[WhenUse] Clash Power +(<style=\"highlight\"># of types of negative effects on the main target</style>) (max 2)\n[WhenUse] Coin Power +1 for every 6 ([Breath] Potency on self + [Burst] Potency on all targets of this attack) (max <style=\"highlight\">4</style>)\n[WhenUse] Deal +<style=\"highlight\">40%</style> damage to the main target for every excess Atk Weight beyond the # of actual targets (in Focused Encounters, the Parts)\n[WhenUse] Gain 6 [Breath]\n[WhenUse] Gain <style=\"highlight\">2</style> [Agility] next turn\n\n[EndSkill] Consume all [Hoegwangbanjo] and [DrunkAwakeningAlly]",
+          "flavor": "The Drunken Palm's secret art and crowning technique. Only two souls in the City are said to have inherited it.",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict <style=\"highlight\">+4</style> [Burst] Count"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict 5 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnStartCoin]\n- Deal +<style=\"highlight\">60%</style> damage to the main target\n- This Coin gains Final Power +<style=\"highlight\">4</style>\n- +<style=\"highlight\">0.5</style> to the main target's Slash Resist. until Attack End"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Deal Pride damage equal to <style=\"highlight\">20</style>% of this Coin's final damage"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflict 1 [Vulnerable] next turn"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

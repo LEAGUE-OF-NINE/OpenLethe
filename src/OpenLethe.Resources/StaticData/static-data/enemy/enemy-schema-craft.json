@@ -2708,6 +2708,161 @@
           9011301
         ]
       }
+    },
+    {
+      "id": 6020,
+      "nameID": 6020,
+      "sdPortrait": "1494",
+      "appearance": "1494_LeRouge_SPA_EmployeeAppearance",
+      "associationList": [
+        "LE_ROUGE",
+        "SISYPHE"
+      ],
+      "unitKeywordList": [
+        "SMALL"
+      ],
+      "level": 60,
+      "slotWeightConditionList": [
+        "Default1"
+      ],
+      "hp": {
+        "defaultStat": 100,
+        "incrementByLevel": 3.45
+      },
+      "defCorrection": 0,
+      "minSpeedList": [
+        1
+      ],
+      "maxSpeedList": [
+        3
+      ],
+      "breakSection": {
+        "sectionList": [
+          30,
+          0
+        ]
+      },
+      "hasMp": true,
+      "lowMorale": -20,
+      "panic": -45,
+      "panicType": 1098,
+      "mentalConditionInfo": {
+        "add": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnWinDuelAsParryingCountMultiply10AndPlus20Percent"
+              },
+              {
+                "conditionID": "OnKillEnemyAsLevelRatioMultiply10"
+              },
+              {
+                "conditionID": "OnKillEnemyByOtherAllyAsLevelRatioMultiply5"
+              }
+            ]
+          }
+        ],
+        "min": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnLoseDuelAsParryingCountMultiply5AndPlus10Percent"
+              }
+            ]
+          }
+        ]
+      },
+      "resistInfo": {
+        "atkResistList": [
+          {
+            "type": "SLASH",
+            "value": 2
+          },
+          {
+            "type": "PENETRATE",
+            "value": 1
+          },
+          {
+            "type": "HIT",
+            "value": 1
+          }
+        ],
+        "attributeResistList": [
+          {
+            "type": "CRIMSON",
+            "value": 1
+          },
+          {
+            "type": "SCARLET",
+            "value": 1
+          },
+          {
+            "type": "AMBER",
+            "value": 1
+          },
+          {
+            "type": "SHAMROCK",
+            "value": 2
+          },
+          {
+            "type": "AZURE",
+            "value": 1
+          },
+          {
+            "type": "INDIGO",
+            "value": 1.75
+          },
+          {
+            "type": "VIOLET",
+            "value": 1.75
+          },
+          {
+            "type": "WHITE",
+            "value": 2
+          },
+          {
+            "type": "BLACK",
+            "value": 2
+          }
+        ]
+      },
+      "startActionSlotNumList": [
+        2,
+        3,
+        3,
+        3
+      ],
+      "startActionSlotNum": 2,
+      "maxActionSlotNum": 3,
+      "patternID": "Normal_AutoPick",
+      "defenseSkillIDList": [],
+      "attributeList": [
+        {
+          "skillId": 149401,
+          "number": 2
+        },
+        {
+          "skillId": 149402,
+          "number": 1
+        },
+        {
+          "skillId": 149403,
+          "number": 1
+        },
+        {
+          "skillId": 149404,
+          "number": 1
+        }
+      ],
+      "passiveSet": {
+        "passiveIdList": [
+          146603,
+          149401,
+          149402
+        ]
+      }
     }
   ]
 }

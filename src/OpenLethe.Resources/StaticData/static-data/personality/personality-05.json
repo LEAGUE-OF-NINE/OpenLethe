@@ -712,7 +712,7 @@
       "id": 10508,
       "updatedDate": 20240222,
       "appearance": "10508_Meursault_KimSatGatAppearance",
-      "unitKeywordList": [ "CLAN", "SMALL" ],
+      "unitKeywordList": [ "CLAN", "SMALL", "EASTERN" ],
       "associationList": [ "BLADE_LINEAGE" ],
       "skillKeywordList": [ "Breath" ],
       "characterId": 5,
@@ -1132,7 +1132,7 @@
       "id": 10512,
       "updatedDate": 20250619,
       "appearance": "10512_Meursault_LeiHengAppearance",
-      "unitKeywordList": [ "FINGER", "SMALL", "THUMB_LEVEL_CAPO_FOUR" ],
+      "unitKeywordList": [ "FINGER", "SMALL", "THUMB_LEVEL_CAPO_FOUR", "EASTERN" ],
       "associationList": [ "THUMB_FINGER" ],
       "unitScriptID": 10512,
       "skillKeywordList": [ "Combustion", "Vibration" ],
@@ -1251,7 +1251,7 @@
       "associationList": [
         "LA_MANCHA_LAND"
       ],
-      "unitKeywordList": [ "SMALL", "BLOODFIEND", "THIRD_DEPENDENT" ],
+      "unitKeywordList": [ "SMALL", "BLOODFIEND", "THIRD_DEPENDENT", "SERVANT_CANCELED" ],
       "unitScriptID": "10513",
       "skillKeywordList": [ "Laceration", "Burst" ],
       "characterId": 5,
@@ -1581,6 +1581,124 @@
         {
           "skillId": 1051503,
           "number": 1
+        }
+      ]
+    },
+    {
+      "id": 10516,
+      "updatedDate": 20261210,
+      "appearance": "10516_Meursault_Heishou_Si_EliteAppearance",
+      "unitKeywordList": [
+        "SMALL",
+        "BLACK_BEAST",
+        "BLACK_BEAST_CHIEF",
+        "EASTERN",
+        "SERVANT"
+      ],
+      "associationList": [
+        "BLACK_BEAST_SNAKE",
+        "H_CORP"
+      ],
+      "skillKeywordList": [
+        "Burst",
+        "Breath"
+      ],
+      "unitScriptID": 10516,
+      "characterId": 5,
+      "panicType": 9999,
+      "season": 8,
+      "additionalAttachment": "EVENT",
+      "defenseSkillIDList": [
+        1051604
+      ],
+      "panicSkillOnErosion": 1000104,
+      "slotWeightConditionList": [
+        "Default1"
+      ],
+      "rank": 3,
+      "hp": {
+        "defaultStat": 76,
+        "incrementByLevel": 3
+      },
+      "defCorrection": 2,
+      "minSpeedList": [
+        3,
+        3,
+        4,
+        4
+      ],
+      "maxSpeedList": [
+        6,
+        7,
+        7,
+        7
+      ],
+      "uniqueAttribute": "VIOLET",
+      "mentalConditionInfo": {
+        "add": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnWinDuelAsParryingCountMultiply10AndPlus20Percent"
+              },
+              {
+                "conditionID": "OnKillEnemyAsLevelRatioMultiply10"
+              },
+              {
+                "conditionID": "OnKillEnemyByOtherAllyAsLevelRatioMultiply5"
+              }
+            ]
+          }
+        ],
+        "min": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnDieAllyAsLevelRatio10"
+              }
+            ]
+          }
+        ]
+      },
+      "breakSection": {
+        "sectionList": [
+          50
+        ]
+      },
+      "resistInfo": {
+        "atkResistList": [
+          {
+            "type": "SLASH",
+            "value": 0.5
+          },
+          {
+            "type": "PENETRATE",
+            "value": 1
+          },
+          {
+            "type": "HIT",
+            "value": 2
+          }
+        ]
+      },
+      "attributeList": [
+        {
+          "skillId": 1051601,
+          "number": 3
+        },
+        {
+          "skillId": 1051602,
+          "number": 2
+        },
+        {
+          "skillId": 1051603,
+          "number": 1
+        },
+        {
+          "skillId": 1051605,
+          "number": 0
         }
       ]
     }

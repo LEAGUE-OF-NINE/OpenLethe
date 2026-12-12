@@ -9328,6 +9328,340 @@
       "buffType": "Neutral",
       "canBeDespelled": false,
       "list": []
+    },
+    {
+      "id": "SnakeHeatMeursault",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Positive",
+      "maxStack": 20,
+      "stackLimitPerTurn": 10,
+      "canBeDespelled": false,
+      "destroyableOnDie": true,
+      "destroyableOnRetreat": true,
+      "list": [
+        {
+          "ability": "AtkAdderPerStack",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "id": "SnakePoison",
+      "iconId": "SnakePoisonJin",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Negative",
+      "maxStack": 2,
+      "canBeDespelled": false,
+      "destroyableOnDie": true,
+      "destroyableOnRetreat": true,
+      "list": [
+        {
+          "ability": "ParryingResultAdder",
+          "value": -1
+        },
+        {
+          "ability": "AttackLevelAdder",
+          "value": -1
+        },
+        {
+          "ability": "DefenseLevelAdder",
+          "value": -1
+        },
+        {
+          "ability": "LoseStackOnRoundEnd",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "SipOfAlcoholAlly",
+      "iconId": "SipOfAlcoholJin",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Positive",
+      "canBeDespelled": true,
+      "destroyableOnDie": true,
+      "destroyableOnRetreat": true,
+      "maxStack": 12,
+      "list": [
+        {
+          "ability": "GiveBuffAfterGettingBuffIfAdded",
+          "buffData": {
+            "buffKeyword": "Breath",
+            "target": "Self",
+            "stack": 0,
+            "turn": 1,
+            "activeRound": 0
+          }
+        },
+        {
+          "ability": "GiveBuffTurnOnBattleEndDivideByStack",
+          "buffData": {
+            "buffKeyword": "Breath",
+            "target": "Self",
+            "stack": 2,
+            "limit": 4
+          }
+        },
+        {
+          "ability": "GiveBuffOnRoundEndDivideByStack",
+          "buffData": {
+            "buffKeyword": "Agility",
+            "target": "Self",
+            "stack": 2,
+            "activeRound": 1,
+            "limit": 3
+          }
+        },
+        {
+          "ability": "RecoverHpOnRoundEndByMaxHpRatioPerStack",
+          "value": 0.01,
+          "buffData": {
+            "limit": 8
+          }
+        }
+      ]
+    },
+    {
+      "id": "DrunkAwakeningAlly",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Positive",
+      "canBeDespelled": true,
+      "destroyableOnDie": true,
+      "destroyableOnRetreat": true,
+      "maxStack": 1,
+      "list": [
+        {
+          "ability": "DefaultAtkSkillCriticalAtkDamageMultiplierToMainTarget",
+          "value": 0.2
+        },
+        {
+          "ability": "ActivateBuffEffectBack"
+        }
+      ]
+    },
+    {
+      "id": "SamjaeGeombeop",
+      "buffClass": "VolatileBuff",
+      "buffType": "Positive",
+      "canBeDespelled": true,
+      "destroyableOnDie": true,
+      "destroyableOnRetreat": true,
+      "maxStack": 1,
+      "list": [
+        {
+          "ability": "AttackLevelAdder",
+          "value": 2
+        },
+        {
+          "ability": "SamjaeGeombeop",
+          "value": 60
+        }
+      ]
+    },
+    {
+      "id": "Paju",
+      "buffClass": "VolatileBuff",
+      "buffType": "Negative",
+      "canBeDespelled": true,
+      "destroyableOnDie": true,
+      "destroyableOnRetreat": true,
+      "maxStack": 1,
+      "list": [
+        {
+          "ability": "TakeSinBuffDamageMultiplier",
+          "value": 0.1,
+          "buffData": {
+            "buffKeyword": "Burst"
+          }
+        },
+        {
+          "ability": "TakeAtkDamageMultiplierIfAttackerBurstOrBreathPersonality",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "YesdragonHarpoon",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Positive",
+      "canBeDespelled": false,
+      "destroyableOnDie": true,
+      "destroyableOnRetreat": true,
+      "maxStack": 1,
+      "list": [
+        {
+          "ability": "GiveBuffOnRoundStart",
+          "buffData": {
+            "buffKeyword": "AttackUp",
+            "target": "Self",
+            "stack": 3,
+            "turn": 0,
+            "activeRound": 0
+          }
+        },
+        {
+          "ability": "GiveBuffOnRoundStart",
+          "buffData": {
+            "buffKeyword": "DefenseDown",
+            "target": "Self",
+            "stack": 3,
+            "turn": 0,
+            "activeRound": 0
+          }
+        },
+        {
+          "ability": "DragonLanceSuperCoin"
+        },
+        {
+          "ability": "YesdragonHarpoonImmortal"
+        },
+        {
+          "ability": "GiveBuffOnRoundEnd",
+          "buffData": {
+            "buffKeyword": "YesdragonHarpoon",
+            "target": "Self",
+            "stack": 1,
+            "turn": 0,
+            "activeRound": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "YesdragonBlood",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Negative",
+      "canBeDespelled": false,
+      "destroyableOnDie": true,
+      "destroyableOnRetreat": true,
+      "maxStack": 10,
+      "list": [
+        {
+          "ability": "YesdragonBloodVulnerable",
+          "value": 0.01
+        },
+        {
+          "ability": "LoseStackOnRoundEnd",
+          "value": 1
+        }
+      ]
+    },
+    {
+      "id": "YesdragonEnhance",
+      "iconId": "YesdragonKaboom",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Positive",
+      "canBeDespelled": false,
+      "destroyableOnDie": false,
+      "destroyableOnRetreat": false,
+      "maxStack": 2,
+      "list": [
+        {
+          "ability": "TakeAtkDamageMultiplierByStack",
+          "value": -0.05
+        },
+        {
+          "ability": "YesdragonFollowerPowerAdder",
+          "value": 1
+        },
+        {
+          "ability": "YesdragonFollowerDmgMultiplierIfStack",
+          "value": 0.2,
+          "buffData": {
+            "stack": 2
+          }
+        },
+        {
+          "ability": "YesdragonRulerGiveBuffOnUse",
+          "buffData": {
+            "buffKeyword": "Breath",
+            "target": "Self",
+            "stack": 0,
+            "turn": 1,
+            "activeRound": 0
+          }
+        },
+        {
+          "ability": "YesdragonRulerPowerAdderByStack",
+          "value": 1
+        },
+        {
+          "ability": "YesdragonRulerPowerAdderByTargetNegativeOnThirdSkill",
+          "value": 1,
+          "buffData": {
+            "stack": 2,
+            "limit": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "YesdragonEnhanceHead",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Positive",
+      "canBeDespelled": false,
+      "destroyableOnDie": false,
+      "destroyableOnRetreat": false,
+      "maxStack": 1,
+      "list": [
+        {
+          "ability": "YesdragonLordImmortal",
+          "value": 0.6,
+          "buffData": {
+            "buffKeyword": "YesdragonBloodAlly",
+            "target": "Self",
+            "stack": 1,
+            "turn": 0,
+            "activeRound": 0
+          }
+        },
+        {
+          "ability": "YesdragonLordEgoDmgMultiplier",
+          "value": 0.3
+        },
+        {
+          "ability": "YesdragonLordEgoDmgMultiplierByTargetNumberOnBB",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "YesdragonBloodAlly",
+      "iconId": "CondensedBloodRefraction",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Positive",
+      "canBeDespelled": false,
+      "destroyableOnDie": false,
+      "destroyableOnRetreat": false,
+      "maxStack": 1,
+      "list": [
+        {
+          "ability": "GiveBuffOnSAByDefaultSkillWithTurnLimit",
+          "turnLimit": 10,
+          "buffData": {
+            "buffKeyword": "YesdragonBlood",
+            "target": "Target",
+            "stack": 1,
+            "turn": 0,
+            "activeRound": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": "Hoegwangbanjo",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Neutral",
+      "canBeDespelled": false,
+      "destroyableOnDie": false,
+      "destroyableOnRetreat": false,
+      "maxStack": 1,
+      "list": [
+        {
+          "ability": "ImmortalHoegwangbanjo",
+          "value": 10
+        }
+      ]
     }
   ]
 }

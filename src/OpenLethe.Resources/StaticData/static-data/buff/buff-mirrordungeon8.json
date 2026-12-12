@@ -40,6 +40,218 @@
           "ability": "DestroyBuffIfNotWildHunt"
         }
       ]
+    },
+    {
+      "id": "YesDragonGift",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Positive",
+      "maxStack": 1,
+      "canBeDespelled": false,
+      "destroyableOnDie": true,
+      "destroyableOnRetreat": true,
+      "list": [
+        {
+          "ability": "GiveBuffOnRoundStart",
+          "buffData": {
+            "buffKeyword": "AttackUp",
+            "target": "Self",
+            "stack": 6,
+            "turn": 0,
+            "activeRound": 0
+          }
+        },
+        {
+          "ability": "GiveBuffOnRoundStart",
+          "buffData": {
+            "buffKeyword": "DefenseDown",
+            "target": "Self",
+            "stack": 6,
+            "turn": 0,
+            "activeRound": 0
+          }
+        },
+        {
+          "ability": "FirstActionSuperCoinOnUseYesDragonGift"
+        },
+        {
+          "ability": "ActivateBuffEffect"
+        }
+      ]
+    },
+    {
+      "id": "YesDragonHostility",
+      "buffClass": "VolatileBuff",
+      "buffType": "Positive",
+      "maxStack": 1,
+      "canBeDespelled": true,
+      "destroyableOnDie": false,
+      "destroyableOnRetreat": true,
+      "list": [
+        {
+          "ability": "SkillPowerResultAdder",
+          "value": 1
+        },
+        {
+          "ability": "GiveBuffAfterGettingBuffIfAdded",
+          "buffData": {
+            "buffKeyword": "Protection",
+            "target": "Self",
+            "stack": 1,
+            "turn": 0,
+            "activeRound": 0
+          }
+        },
+        {
+          "ability": "ActivateBuffEffect"
+        }
+      ]
+    },
+    {
+      "id": "RailWayTwoGift",
+      "buffClass": "NonVolatileWithCustomDesc",
+      "buffType": "Positive",
+      "maxStack": 15,
+      "canBeDespelled": false,
+      "destroyableOnRetreat": false,
+      "destroyableOnDie": false,
+      "list": [
+        {
+          "ability": "RandomAttributeDmgMultiplierRailWayTwoGift",
+          "value": 0.1
+        }
+      ]
+    },
+    {
+      "id": "AlriuneGift",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Negative",
+      "canBeDespelled": true,
+      "destroyableOnRetreat": true,
+      "destroyableOnDie": true,
+      "maxStack": 1,
+      "list": [
+        {
+          "ability": "TakeSinBuffDamageMultiplier",
+          "value": 0.1,
+          "buffData": {
+            "buffKeyword": "Sinking"
+          }
+        },
+        {
+          "ability": "TakeVibrationExplosionDmgMultiplierByValue",
+          "value": 0.1
+        },
+        {
+          "ability": "TakeVibrationExplosionBsDmgMultiplierByValue",
+          "value": 0.1
+        },
+        {
+          "ability": "ActivateBuffEffect"
+        }
+      ]
+    },
+    {
+      "id": "FlowerLaurelWreathMirror",
+      "iconId": "FlowerLaurelWreath",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Positive",
+      "canBeDespelled": false,
+      "destroyableOnDie": true,
+      "destroyableOnRetreat": true,
+      "maxStack": 1,
+      "playerImportanceLevel": 3,
+      "list": [
+        {
+          "ability": "RemoveBreakSectionsWhenGetBuff"
+        },
+        {
+          "ability": "ParryingResultAdder",
+          "value": 2
+        },
+        {
+          "ability": "TakeSinBuffDamageMultiplier",
+          "value": -0.5,
+          "buffData": {
+            "buffKeyword": "Sinking"
+          }
+        },
+        {
+          "ability": "RecoverSelfMpOnRoundEnd",
+          "value": 10
+        },
+        {
+          "ability": "GiveBuffOnRoundEnd",
+          "buffData": {
+            "buffKeyword": "Agility",
+            "target": "Self",
+            "stack": 5,
+            "turn": 0,
+            "activeRound": 1
+          }
+        },
+        {
+          "ability": "RecoverEveryAllyIncludeAssistMpOnWinDuel",
+          "value": 5
+        },
+        {
+          "ability": "ActivateBuffEffect"
+        }
+      ]
+    },
+    {
+      "id": "AlriuneSillageMirror",
+      "iconId": "AlriuneSillage",
+      "buffClass": "NonvolatileBuff",
+      "buffType": "Negative",
+      "canBeDespelled": false,
+      "destroyableOnDie": true,
+      "destroyableOnRetreat": true,
+      "maxStack": 30,
+      "list": [
+        {
+          "ability": "TakeMpDmgSelfByStackOnRoundEnd",
+          "value": 1
+        },
+        {
+          "ability": "GiveBuffOnTakeSinBuffDamage_Sinking",
+          "buffData": {
+            "buffKeyword": "AlriuneSillageMirror",
+            "target": "Self",
+            "stack": 1,
+            "turn": 0,
+            "activeRound": 0
+          }
+        },
+        {
+          "ability": "GiveBuffOnVEAlriuneSillage",
+          "value": 3,
+          "buffData": {
+            "buffKeyword": "AlriuneSillageMirror",
+            "target": "Target",
+            "stack": 2,
+            "turn": 0,
+            "activeRound": 0
+          }
+        },
+        {
+          "ability": "VibrationExplosionAlriuneSillage",
+          "attribute": "AZURE",
+          "buffData": {
+            "buffKeyword": "Sinking",
+            "target": "Target",
+            "stack": 0,
+            "turn": 0,
+            "activeRound": 0
+          }
+        },
+        {
+          "ability": "GiveBuffToAlliesOnDieAlriuneSillage",
+          "value": 0.5
+        },
+        {
+          "ability": "ActivateBuffEffect"
+        }
+      ]
     }
   ]
 }

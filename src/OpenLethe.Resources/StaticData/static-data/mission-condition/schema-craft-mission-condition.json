@@ -1,0 +1,795 @@
+{
+  "list": [
+    {
+      "id": 401001001,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [1] }
+      ]
+    },
+    {
+      "id": 401001002,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [2] }
+      ]
+    },
+    {
+      "id": 401001003,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [3] }
+      ],
+      "uiConfig": {
+        "textTags": [ "value" ]
+      }
+    },
+    {
+      "id": 401001005,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [4] }
+      ],
+      "uiConfig": {
+        "textTags": [ "value" ]
+      }
+    },
+    {
+      "id": 401001008,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5] }
+      ],
+      "uiConfig": {
+        "textTags": [ "value" ]
+      }
+    },
+    {
+      "id": 401001012,
+      "type": "SCHEMA_CRAFT_BATTLE_WIN",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "ELITE_WIN_COUNT", "min": 1 }
+      ],
+      "uiConfig": {
+        "textTags": [ "value" ]
+      }
+    },
+    {
+      "id": 401001013,
+      "type": "SCHEMA_CRAFT_BATTLE_WIN",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "BOSS_WIN_COUNT", "min": 1 }
+      ],
+      "uiConfig": {
+        "textTags": [ "value" ]
+      }
+    },
+    {
+      "id": 401002001,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5] },
+        { "target": "FINAL_BOSS", "filters": [{"key": "bossKey", "names": ["JUN"]}], "min": 1 }
+      ]
+    },
+    {
+      "id": 401002002,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5] },
+        { "target": "FINAL_BOSS", "filters": [{"key": "bossKey", "names": ["RICARDO"]}], "min": 1 }
+      ]
+    },
+    {
+      "id": 401002003,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5] },
+        { "target": "FINAL_BOSS", "filters": [{"key": "bossKey", "names": ["CLEANERS"]}], "min": 1 }
+      ]
+    },
+    {
+      "id": 401002004,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5] },
+        { "target": "FINAL_BOSS", "filters": [{"key": "bossKey", "names": ["ALLEY"]}], "min": 1 }
+      ]
+    },
+    {
+      "id": 401002005,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5] },
+        { "target": "FINAL_BOSS", "filters": [{"key": "bossKey", "names": ["BLACKCLOUD"]}], "min": 1 }
+      ]
+    },
+    {
+      "id": 401002006,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [6] }
+      ]
+    },
+    {
+      "id": 401003001,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "skillKeyword", "names": ["Combustion"]}], "min": 8 }
+      ]
+    },
+    {
+      "id": 401003002,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "skillKeyword", "names": ["Laceration"]}], "min": 8 }
+      ]
+    },
+    {
+      "id": 401003003,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "skillKeyword", "names": ["Vibration"]}], "min": 8 }
+      ]
+    },
+    {
+      "id": 401003004,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "skillKeyword", "names": ["Burst"]}], "min": 8 }
+      ]
+    },
+    {
+      "id": 401003005,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "skillKeyword", "names": ["Sinking"]}], "min": 8 }
+      ]
+    },
+    {
+      "id": 401003006,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "skillKeyword", "names": ["Breath"]}], "min": 8 }
+      ]
+    },
+    {
+      "id": 401003007,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "skillKeyword", "names": ["Charge"]}], "min": 8 }
+      ]
+    },
+    {
+      "id": 401003008,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "atkTypeTwoSkills", "names": ["SLASH"]}], "min": 8 }
+      ]
+    },
+    {
+      "id": 401003009,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "atkTypeTwoSkills", "names": ["PENETRATE"]}], "min": 8 }
+      ]
+    },
+    {
+      "id": 401003010,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "atkTypeTwoSkills", "names": ["HIT"]}], "min": 8 }
+      ]
+    },
+    {
+      "id": 401003011,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "unitKeyword", "names": ["H_CORP"]}], "min": 6 }
+      ]
+    },
+    {
+      "id": 401003012,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "unitKeyword", "names": ["SPIDER_HOUSE"]}], "min": 6 }
+      ]
+    },
+    {
+      "id": 401003013,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "unitKeyword", "names": ["BLADE_LINEAGE"]}], "min": 6 }
+      ]
+    },
+    {
+      "id": 401003014,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "unitKeyword", "names": ["SISYPHE"]}], "min": 6 }
+      ]
+    },
+    {
+      "id": 401003015,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "unitKeyword", "names": ["LA_MANCHA_LAND"]}], "min": 4 }
+      ]
+    },
+    {
+      "id": 401003016,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "unitKeyword", "names": ["THUMB_FINGER"]}], "min": 4 }
+      ]
+    },
+    {
+      "id": 401003017,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "unitKeyword", "names": ["INDEX_FINGER"]}], "min": 3 }
+      ]
+    },
+    {
+      "id": 401003018,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "unitKeyword", "names": ["MIDDLE_FINGER"]}], "min": 6 }
+      ]
+    },
+    {
+      "id": 401003019,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "unitKeyword", "names": ["RING_FINGER"]}], "min": 4 }
+      ]
+    },
+    {
+      "id": 401003020,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "unitKeyword", "names": ["DAWN"]}], "min": 3 }
+      ]
+    },
+    {
+      "id": 401003021,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "unitKeyword", "names": ["WEDGE"]}], "min": 3 }
+      ]
+    },
+    {
+      "id": 401003022,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5] },
+        { "target": "AUTO_SELECT", "ids": [1] }
+      ],
+      "uiConfig": {
+        "textTags": [ "value" ]
+      }
+    },
+    {
+      "id": 401003025,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5] },
+        { "target": "AUTO_SELECT", "ids": [0] },
+        { "target": "START_COST", "max": 3 }
+      ]
+    },
+    {
+      "id": 401003026,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "BUILD_POWER_SHORTFALL", "min": 1 }
+      ]
+    },
+    {
+      "id": 401003027,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "BUILD_POWER", "min": 800 }
+      ]
+    },
+    {
+      "id": 401003028,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "BUILD_POWER", "min": 1200 }
+      ]
+    },
+    {
+      "id": 401003029,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "BUILD_POWER", "min": 1500 }
+      ]
+    },
+    {
+      "id": 401004001,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "sync", "ids": [4]}], "min": 4 }
+      ]
+    },
+    {
+      "id": 401004002,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "sync", "ids": [4]}], "min": 6 }
+      ]
+    },
+    {
+      "id": 401004003,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "sync", "ids": [4]}], "min": 7 }
+      ]
+    },
+    {
+      "id": 401004004,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "sync", "ids": [4]}], "min": 8 }
+      ]
+    },
+    {
+      "id": 401004005,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5] },
+        { "target": "ROLL_PENALTY_COUNT", "min": 2 }
+      ]
+    },
+    {
+      "id": 401005001,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [1]}, {"key": "sync", "ids": [4]}, {"key": "egoGrade", "names": ["ZAYIN"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [1]}, {"key": "egoGrade", "names": ["TETH"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [1]}, {"key": "egoGrade", "names": ["HE"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [1]}, {"key": "egoGrade", "names": ["WAW"]}], "min": 1 }
+      ]
+    },
+    {
+      "id": 401005002,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [2]}, {"key": "sync", "ids": [4]}, {"key": "egoGrade", "names": ["ZAYIN"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [2]}, {"key": "egoGrade", "names": ["TETH"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [2]}, {"key": "egoGrade", "names": ["HE"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [2]}, {"key": "egoGrade", "names": ["WAW"]}], "min": 1 }
+      ]
+    },
+    {
+      "id": 401005003,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [3]}, {"key": "sync", "ids": [4]}, {"key": "egoGrade", "names": ["ZAYIN"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [3]}, {"key": "egoGrade", "names": ["TETH"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [3]}, {"key": "egoGrade", "names": ["HE"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [3]}, {"key": "egoGrade", "names": ["WAW"]}], "min": 1 }
+      ]
+    },
+    {
+      "id": 401005004,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [4]}, {"key": "sync", "ids": [4]}, {"key": "egoGrade", "names": ["ZAYIN"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [4]}, {"key": "egoGrade", "names": ["TETH"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [4]}, {"key": "egoGrade", "names": ["HE"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [4]}, {"key": "egoGrade", "names": ["WAW"]}], "min": 1 }
+      ]
+    },
+    {
+      "id": 401005005,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [5]}, {"key": "sync", "ids": [4]}, {"key": "egoGrade", "names": ["ZAYIN"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [5]}, {"key": "egoGrade", "names": ["TETH"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [5]}, {"key": "egoGrade", "names": ["HE"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [5]}, {"key": "egoGrade", "names": ["WAW"]}], "min": 1 }
+      ]
+    },
+    {
+      "id": 401005006,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [6]}, {"key": "sync", "ids": [4]}, {"key": "egoGrade", "names": ["ZAYIN"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [6]}, {"key": "egoGrade", "names": ["TETH"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [6]}, {"key": "egoGrade", "names": ["HE"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [6]}, {"key": "egoGrade", "names": ["WAW"]}], "min": 1 }
+      ]
+    },
+    {
+      "id": 401005007,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [7]}, {"key": "sync", "ids": [4]}, {"key": "egoGrade", "names": ["ZAYIN"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [7]}, {"key": "egoGrade", "names": ["TETH"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [7]}, {"key": "egoGrade", "names": ["HE"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [7]}, {"key": "egoGrade", "names": ["WAW"]}], "min": 1 }
+      ]
+    },
+    {
+      "id": 401005008,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [8]}, {"key": "sync", "ids": [4]}, {"key": "egoGrade", "names": ["ZAYIN"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [8]}, {"key": "egoGrade", "names": ["TETH"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [8]}, {"key": "egoGrade", "names": ["HE"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [8]}, {"key": "egoGrade", "names": ["WAW"]}], "min": 1 }
+      ]
+    },
+    {
+      "id": 401005009,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [9]}, {"key": "sync", "ids": [4]}, {"key": "egoGrade", "names": ["ZAYIN"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [9]}, {"key": "egoGrade", "names": ["TETH"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [9]}, {"key": "egoGrade", "names": ["HE"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [9]}, {"key": "egoGrade", "names": ["WAW"]}], "min": 1 }
+      ]
+    },
+    {
+      "id": 401005010,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [10]}, {"key": "sync", "ids": [4]}, {"key": "egoGrade", "names": ["ZAYIN"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [10]}, {"key": "egoGrade", "names": ["TETH"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [10]}, {"key": "egoGrade", "names": ["HE"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [10]}, {"key": "egoGrade", "names": ["WAW"]}], "min": 1 }
+      ]
+    },
+    {
+      "id": 401005011,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [11]}, {"key": "sync", "ids": [4]}, {"key": "egoGrade", "names": ["ZAYIN"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [11]}, {"key": "egoGrade", "names": ["TETH"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [11]}, {"key": "egoGrade", "names": ["HE"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [11]}, {"key": "egoGrade", "names": ["WAW"]}], "min": 1 }
+      ]
+    },
+    {
+      "id": 401005012,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [12]}, {"key": "sync", "ids": [4]}, {"key": "egoGrade", "names": ["ZAYIN"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [12]}, {"key": "egoGrade", "names": ["TETH"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [12]}, {"key": "egoGrade", "names": ["HE"]}], "min": 1 },
+        { "target": "DECK", "filters": [{"key": "characterId", "ids": [12]}, {"key": "egoGrade", "names": ["WAW"]}], "min": 1 }
+      ]
+    },
+    {
+      "id": 401005013,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "PACK_SWAP_COUNT", "min": 5 }
+      ]
+    },
+    {
+      "id": 401005014,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "PACK_SWAP_COUNT", "min": 10 }
+      ]
+    },
+    {
+      "id": 401005015,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "PACK_SWAP_COUNT", "min": 15 }
+      ]
+    },
+    {
+      "id": 401005016,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5] },
+        { "target": "PACK_SWAP_COUNT", "max": 0 }
+      ]
+    },
+    {
+      "id": 401005017,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "PERSONALITY_REFRESH_COUNT", "min": 5 }
+      ]
+    },
+    {
+      "id": 401005018,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "PERSONALITY_REFRESH_COUNT", "min": 10 }
+      ]
+    },
+    {
+      "id": 401005019,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "PERSONALITY_REFRESH_COUNT", "min": 15 }
+      ]
+    },
+    {
+      "id": 401005020,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5] },
+        { "target": "PERSONALITY_REFRESH_COUNT", "max": 0 }
+      ]
+    },
+    {
+      "id": 401005021,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5] },
+        { "target": "TEMPTATION_ACCEPT_COUNT", "min": 1 }
+      ]
+    },
+    {
+      "id": 401005022,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5] },
+        { "target": "TEMPTATION_ACCEPT_COUNT", "min": 2 }
+      ]
+    },
+    {
+      "id": 401005023,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "NORMAL_EVENT_VISIT_COUNT", "min": 2 }
+      ]
+    },
+    {
+      "id": 401005024,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5] },
+        { "target": "ROLL_PENALTY_TOTAL", "max": 0 }
+      ]
+    },
+    {
+      "id": 401005025,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "AUTO_SELECT", "ids": [1] },
+        { "target": "START_PERSONALITY_KEPT", "ids": [1] }
+      ]
+    },
+    {
+      "id": 401005026,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "EVENT_OPTION", "ids": [61], "min": 1 }
+      ]
+    },
+    {
+      "id": 401006001,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "HARDSHIP", "min": 1 }
+      ]
+    },
+    {
+      "id": 401006002,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5] },
+        { "target": "ROLL_PENALTY_COUNT", "min": 1 }
+      ]
+    },
+    {
+      "id": 401006003,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5] },
+        { "target": "HARDSHIP", "min": 1 },
+        { "target": "ROLL_PENALTY_COUNT", "min": 1 }
+      ]
+    },
+    {
+      "id": 401006004,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5] },
+        { "target": "RETRY_COUNT", "max": 0 }
+      ]
+    },
+    {
+      "id": 401007001,
+      "type": "SCHEMA_CRAFT_BATTLE_WIN",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "BATTLE_MAX_KILL_COUNT", "min": 5 }
+      ]
+    },
+    {
+      "id": 401007002,
+      "type": "SCHEMA_CRAFT_BATTLE_WIN",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "RUN_MAX_KILL_COUNT", "min": 30 }
+      ]
+    },
+    {
+      "id": 401007003,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "BATTLE_MAX_DAMAGE_SHARE", "min": 50 }
+      ]
+    },
+    {
+      "id": 401007004,
+      "type": "KILL_ENEMY_ONCE_EGO_SKILL",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "KILL_COUNT", "min": 3 }
+      ]
+    },
+    {
+      "id": 401007005,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5, 6] },
+        { "target": "BATTLE_EGO_USE_COUNT", "min": 5 }
+      ]
+    },
+    {
+      "id": 401007006,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "BATTLE_ALLY_DEATH_COUNT", "max": 0 }
+      ]
+    },
+    {
+      "id": 401007007,
+      "type": "SCHEMA_CRAFT_SECTION_CLEAR",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CLEARED_SECTION", "ids": [5] },
+        { "target": "ALLY_DEATH_COUNT", "max": 2 }
+      ]
+    },
+    {
+      "id": 401007008,
+      "type": "SCHEMA_CRAFT_MISSION_MINE_BATTOJUTSU_CANCEL",
+      "valueType": "ACCUMULATED",
+      "conditions": [
+        { "target": "CANCEL_COUNT", "min": 2 }
+      ]
+    }
+  ]
+}

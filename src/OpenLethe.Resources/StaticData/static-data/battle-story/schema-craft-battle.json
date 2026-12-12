@@ -265,7 +265,7 @@
       "isBatonPassOn": "TRUE",
       "waveList": [
         {
-          "battleMapInfo": { "mapName": "Cp10RPG_3F_LaRougeHighDomestic" },
+          "battleMapInfo": { "mapName": "LarougeBackstreet" },
           "unitList": [
             { "unitID": 6014, "unitCount": 1, "unitLevel": 63 },
             { "unitID": 6015, "unitCount": 3, "unitLevel": 63 }
@@ -369,6 +369,61 @@
       "questlist": [ { "args": [ "10" ], "localizeId": 1 } ],
       "rewardList": [],
       "stageScriptList": [ "LimtoProtoBoss" ]
+    },
+    {
+      "id": 60006,
+      "stageLevel": 65,
+      "stageType": "Abnormality",
+      "participantInfo": {
+        "min": 1,
+        "max": 8
+      },
+      "isBatonPassOn": "TRUE",
+      "waveList": [
+        {
+          "battleMapInfo": {
+            "mapName": "LarougeBackstreet"
+          },
+          "unitList": [
+            {
+              "unitID": 6001,
+              "unitCount": 1,
+              "unitLevel": 65
+            },
+            {
+              "unitID": 6003,
+              "unitCount": 3,
+              "unitLevel": 65
+            }
+          ],
+          "subUnitList": [
+            {
+              "unitID": 6003,
+              "unitCount": 3,
+              "unitLevel": 65,
+              "isHide": true
+            }
+          ],
+          "bgmList": [
+            "Battle_Schemacraft_Empty_Cradle"
+          ]
+        }
+      ],
+      "staminaCost": 0,
+      "recommendedLevel": 65,
+      "turnLimit": 99,
+      "questlist": [
+        {
+          "args": [
+            "10"
+          ],
+          "localizeId": 1
+        }
+      ],
+      "rewardList": [],
+      "stageScriptList": [
+        "LimtoProtoBoss"
+      ]
     }
   ]
 }

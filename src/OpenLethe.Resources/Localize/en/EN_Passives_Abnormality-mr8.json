@@ -28,6 +28,219 @@
       "id": 156404,
       "name": "The Battle Continues",
       "desc": "Start this Encounter with 45 SP"
+    },
+    {
+      "id": 160301,
+      "name": "Observation",
+      "desc": "Upon entering the Encounter for the first time, apply 1 [ObservedPerson] on all enemies; then, gain [Breath] Potency and Count equal to the number of units with [ObservedPerson]\n\nTurn Start: Apply 1 [ObservedPerson] against targets without [ObservedPerson]\n\nFor every 10 [ObservedPerson] on the target, inflict +1 more [Vibration] Potency and Count with this unit's Skills (max 3)"
+    },
+    {
+      "id": 160302,
+      "name": "Adaptation",
+      "desc": "Gain 1 [Breath] Potency every time this unit inflicts damage with Attack Skill effects (15 per turn)\n- If the target has 15+ [ObservedPerson], gain 1 additional [Breath] Potency with every hit\n\nGain +1 [Breath] Count every time this unit takes damage from a Sinner's Attack Skill effects (15 per turn)\n- If the target has 15+ [ObservedPerson], gain +1 additional [Breath] Count with every hit taken\n\n<color=#ff9000><mark=#ff000040><b><u>Turn Start: Inflict 3 [ResultReduction] and 5 [ObservedPerson] to the Sinner who dealt the most damage to this unit in the previous turn\n- If the target has 30 [ObservedPerson], inflict 5 [ResultReduction] instead</u></b></mark></color>"
+    },
+    {
+      "id": 160303,
+      "name": "Defense Mechanism",
+      "desc": "Turn Start: <color=#ff9000><mark=#ff000040><b><u>Gain Shield equal to 30% of missing HP (Shield HP cannot exceed 25% of the max HP)</u></b></mark></color>\n- If this unit has [Combustion], lose ([Combustion] Count x 1.5)% Shield HP\n- Shield takes +100% damage from [Burst] effects\n\nTurn End: If the Shield gained due to this effect is destroyed, for the rest of this Encounter, gain 1 [DefenseDown] at Turn Start for every instance the Shield has been destroyed (max 5)"
+    },
+    {
+      "id": 160304,
+      "name": "Confirmation Bias",
+      "desc": "Turn End: <color=#ff9000><mark=#ff000040><b><u>Siphon 10 SP from Sinners</u></b></mark></color> (max 3 Sinners in descending order of SP; does not apply cumulatively on the same target)\n(Does not activate if Hohenheim is Panicked)\n\n<color=#ff9000><mark=#ff000040><b><u>This unit's SP does not drop below 15</u></b></mark></color>"
+    },
+    {
+      "id": 160305,
+      "name": "Establish Hypothesis",
+      "desc": "On Turn 3: Gains a new pattern and prepares to use a powerful Skill.\nAfter Turn 3 is over: The above effect activates when this unit has 30+ [Breath] Count at Turn End\n\nIf this unit did not take any HP damage during the preparation period before using the powerful Skill, greatly enhance the Skill (does not count damages taken by Shield HP)"
+    },
+    {
+      "id": 160306,
+      "name": "Maladaptation",
+      "desc": "When weakened due to a Choice Event, this Passive replaces 「Adaptation」\n\nGain 1 [Breath] Potency every time this unit inflicts damage with Attack Skill effects (15 per turn)\n- If the target has 15+ [ObservedPerson], gain 1 additional [Breath] Potency with every hit; however, reduce the target's [ObservedPerson] by 3\n\nGain +1 [Breath] Count every time this unit takes damage from a Sinner's Attack Skill effects (15 per turn)\n- If the target has 15+ [ObservedPerson], gain +1 additional [Breath] Count with every hit taken; however, reduce the target's [ObservedPerson] by 3\n\nCritical damage does not increase or decrease"
+    },
+    {
+      "id": 160307,
+      "name": "Inadequate Defense Mechanism",
+      "desc": "When weakened due to a Choice Event, this Passive replaces 「Defense Mechanism」\n\nTurn Start: Gain Shield equal to 15% of missing HP (Shield HP cannot exceed 5% of the max HP)\n- If this unit has [Combustion], lose ([Combustion] Count x 2)% Shield HP\n- Shield takes +150% damage from [Burst] effects\n\nTurn End: If the Shield gained due to this effect is destroyed, for the rest of this Encounter, gain 2 [DefenseDown] at Turn Start for every instance the Shield has been destroyed (max 10)"
+    },
+    {
+      "id": 160308,
+      "name": "Self-doubt",
+      "desc": "When weakened due to a Choice Event, this Passive replaces 「Confirmation Bias」\n\nTurn Start: <color=#ff9000><mark=#ff000040><b><u>Gain 3 [Vulnerable]</u></b></mark></color> and lose 15 SP\nTurn End: Siphon 5 SP from targets with higher SP than this unit (max 3 targets; in descending order of SP; cannot stack on the same target)\n(Does not activate if Hohenheim is Panicked)"
+    },
+    {
+      "id": 160309,
+      "name": "Adaptation",
+      "desc": "Gain 1 [Breath] Potency every time this unit inflicts damage with Attack Skill effects (15 per turn)\n- If the target has 15+ [ObservedPerson], gain 1 additional [Breath] Potency with every hit\n\nGain +1 [Breath] Count every time this unit takes damage from a Sinner's Attack Skill effects (15 per turn)\n- If the target has 15+ [ObservedPerson], gain +1 additional [Breath] Count with every hit taken\n\n<color=#ff9000><mark=#ff000040><b><u>Turn Start: Inflict 3 [ResultReduction] and 5 [ObservedPerson] to the Sinner who dealt the most damage to this unit in the previous turn\n- If the target has 30 [ObservedPerson], inflict 5 [ResultReduction] instead</u></b></mark></color>"
+    },
+    {
+      "id": 160310,
+      "name": "Defense Mechanism",
+      "desc": "Turn Start: <color=#ff9000><mark=#ff000040><b><u>Gain Shield equal to 30% of missing HP (Shield HP cannot exceed 25% of the max HP)</u></b></mark></color>\n- If this unit has [Combustion], lose ([Combustion] Count x 1.5)% Shield HP\n- Shield takes +100% damage from [Burst] effects\n\nTurn End: If the Shield gained due to this effect is destroyed, for the rest of this Encounter, gain 1 [DefenseDown] at Turn Start for every instance the Shield has been destroyed (max 5)"
+    },
+    {
+      "id": 160311,
+      "name": "Maladaptation",
+      "desc": "When weakened due to a Choice Event, this Passive replaces 「Adaptation」\n\nGain 1 [Breath] Potency every time this unit inflicts damage with Attack Skill effects (15 per turn)\n- If the target has 15+ [ObservedPerson], gain 1 additional [Breath] Potency with every hit; however, reduce the target's [ObservedPerson] by 3\n\nGain +1 [Breath] Count every time this unit takes damage from a Sinner's Attack Skill effects (15 per turn)\n- If the target has 15+ [ObservedPerson], gain +1 additional [Breath] Count with every hit taken; however, reduce the target's [ObservedPerson] by 3\n\nCritical damage does not increase or decrease"
+    },
+    {
+      "id": 160312,
+      "name": "Fixed Panic",
+      "desc": "Apply the [PanicChangeLock] effect\nTurn End: If this unit is in Panic, raise SP to 45"
+    },
+    {
+      "id": 160601,
+      "name": "Let's Play Tag! Here I Go!",
+      "desc": "Turn Start: If there are no [TagGameBuff]s on the field, 1/2/3 Peccatulum Invidiae gain 3 [TagGameBuff] based on the following priority (the number of units receiving this effect increases every time this effect activates; application of the effect is randomized within priority):\n  • 1st Priority: Meursault, Don Quixote, Sinclair\n  • 2nd Priority: Heathcliff, Ishmael\n  • 3rd Priority: Outis\n\n<color=#ff9000><mark=#ff000040><b><u>If the [TagGameBuff] effect expires while the Peccatulum Invidiae that had the [TagGameBuff] effect is alive,</u></b></mark></color> activate the following effects:\n- All Sinners take fixed damage equal to 40% HP each (can be killed or Staggered by this effect)\n- Reduce SP to -45 for a random Sinner who can enter <noparse>E.G.O Corrosion</noparse> or Panic\n\nIf the Peccatulum Invidiae that has the [TagGameBuff] effect is killed by a Sinner, the said Sinner gains 1 [ResultEnhancement] for the rest of this Encounter (once per Skill; this effect can be gained cumulatively)"
+    },
+    {
+      "id": 160602,
+      "name": "Will You Play? Will You Play? Will You Play?",
+      "desc": "Turn End: If this unit is the only surviving ally, or if the Core is at 50%- HP, use \"Let's Play Together Forever~!\" next turn (once per Encounter)"
+    },
+    {
+      "id": 160603,
+      "name": "No More Playtime",
+      "desc": "Turn Start: The \"Stuffed Toy\" Part <color=#ff9000><mark=#ff000040><b><u>gains [Protection] equal to the number of Peccatulum Invidiae excluding this unit</u></b></mark></color>\n\nWhen the \"Stuffed Toy\" Part is destroyed, Will You Play? and remaining Peccatulum Invidiae are killed"
+    },
+    {
+      "id": 160604,
+      "name": "Attachment Plushie",
+      "desc": "<color=#ff9000><mark=#ff000040><b><u>HP damage taken by the Core is fixed at 0</u></b></mark></color>"
+    },
+    {
+      "id": 160701,
+      "name": "Suppressed Might",
+      "desc": "Upon entering the Encounter, gain [MiddleFingerLeashBuff]"
+    },
+    {
+      "id": 162101,
+      "name": "Life Hanging on a Wedge [一櫼之命]",
+      "desc": "Encounter Start: Gain 3 [YesdragonSelfRefraction]\nTurn End: Gain 1 [YesdragonSelfRefraction] next turn\nGain +1 more [YesdragonSelfRefraction] from this effect every time the \"Thundering Wrath\" Passive triggers"
+    },
+    {
+      "id": 162102,
+      "name": "Thundering Wrath [震怒]",
+      "desc": "The Inverted Scale Part takes damage only from Skills that it is the main target of; does not take damage from any other sources\nWhen the Inverted Scale Part is hit, remove the Inverted Scale Part from the Skill Slots next turn; gain 1 [AttackUp] and 1 [DefenseDown] for every [YesdragonSelfRefraction] Stack consumed by the \"Wrath of the Inverted Scale\" Skill"
+    },
+    {
+      "id": 162104,
+      "name": "Dragon's Scale",
+      "desc": "Unaffected by [Agility] and [Binding]\nTake -50% HP damage from [Combustion], [Laceration], [Vibration], [Burst], and [Sinking]; -50% to Stagger Threshold raised by [Vibration]"
+    },
+    {
+      "id": 162105,
+      "name": "The Unreachable Heavens",
+      "desc": "Encounter Start: The Head Part gains Shield equal to 100% of this unit's max HP\nDoes not lose Shield at Turn End\nWhen the Shield is broken, enter a new phase"
+    },
+    {
+      "id": 162201,
+      "name": "Tarnished Body",
+      "desc": "All Parts become Breakable and Unseverable\nBroken Parts regenerate in 3 turns with 30% HP"
+    },
+    {
+      "id": 162202,
+      "name": "Life Hanging on a Wedge [一櫼之命]",
+      "desc": "Cannot be killed as long as the <noparse>Flower-burying Wedge</noparse> Part isn't broken"
+    },
+    {
+      "id": 162203,
+      "name": "Broken Scale",
+      "desc": "When the Inverted Scale Part is broken, the \"Thundering Wrath\" Passive does not activate, and all Parts gain 6 [DefenseDown]\nWhile the Inverted Scale Part is broken, all Parts gain 3 [AttackUp] and 6 [DefenseDown] at Turn Start"
+    },
+    {
+      "id": 162204,
+      "name": "Broken Skull",
+      "desc": "While the Head part is broken, all Parts gain 2 [Vulnerable] every turn"
+    },
+    {
+      "id": 162207,
+      "name": "Erumpent Flower-burying Efflorescence [梅花滿開]",
+      "desc": "Encounter Start: Gain 3 [YesdragonSelfRefraction]\nTurn End: Gain 1 [YesdragonSelfRefraction] next turn\nGain +1 more [YesdragonSelfRefraction] from this effect every time the \"Thundering Wrath\" Passive triggers\n- When the Inverted Scale regenerates, reset the increased [YesdragonSelfRefraction] gain"
+    },
+    {
+      "id": 162208,
+      "name": "Thundering Wrath [震怒]",
+      "desc": "The Inverted Scale Part takes damage only from Skills that it is the main target of; does not take damage from any other sources\nWhen the Inverted Scale Part is hit, remove the Inverted Scale Part from the Skill Slots next turn; gain 1 [AttackUp] and 1 [DefenseDown] for every [YesdragonSelfRefraction] Stack consumed by the \"Wrath of the Inverted Scale\" Skill"
+    },
+    {
+      "id": 162301,
+      "name": "Dragon's Vein [龍脈]",
+      "desc": "Turn Start: Gain Shield equal to 300% of the Core's max HP\n- This effect does not trigger when Attack Skills are equipped\nTurn Start: When Staggered, recover from Stagger"
+    },
+    {
+      "id": 162302,
+      "name": "The Dragon's Bleeding Vein",
+      "desc": "When hit, apply [YesdragonPower] on the attacker next turn\n\nOn death, immediately apply [YesdragonPower] on all Sinners"
+    },
+    {
+      "id": 162303,
+      "name": "One Last Radiance [回光返照]",
+      "desc": "When this unit takes damage that brings its HP down to 0, this unit's HP does not drop below 1 for the turn; recover from Stagger due to damage\nFor the rest of the turn, this unit cannot be Staggered or killed due to damage; then, use \"Impale the Self, Impurity[TabExplain] to Purge\" at the very end of that turn"
+    },
+    {
+      "id": 162304,
+      "name": "Lofty Energy",
+      "desc": "This unit cannot be subject to healing or Assist Defense[TabExplain] effects\nTake damage only from Skills that this unit is the main target of; does not take damage from any other sources"
+    },
+    {
+      "id": 162306,
+      "name": "Refracted Egress",
+      "desc": "Cannot Retreat"
+    },
+    {
+      "id": 162401,
+      "name": "Return to Origin [物歸原主]",
+      "desc": "When hit by Yinglong's \"Levinfall\" Skill, die instantly and apply 1 [YesdragonSelfRefraction] on Yinglong"
+    },
+    {
+      "id": 163501,
+      "name": "A Doll Molded from Clay",
+      "desc": "Encounter Start: Heal to max HP\n\nThe Core and the Part do not take damage from [Combustion] and [Laceration]",
+      "flavor": "That porcelain-like skin came from clay."
+    },
+    {
+      "id": 163502,
+      "name": "Unwithering Flower",
+      "desc": "Combat Start: Gain 1 [AlriunePetal]\n\nIf this unit becomes Staggered,\n- Gain 2 [Vulnerable] next turn\n- Heal 20 SP on Sinners and Assist Units\n- Turn Start: If this unit recovered from Stagger, reset [AlriunePetal] to 1\n\nTurn Start: If no enemies have [FlowerLaurelWreathMirror], <color=#ff6000><mark color=#ff000040><b><u>equip the \"Fragrant Laurel Wreath\" Skill</color></mark></b></u>\n- Equip the said Skill next turn if this unit equipped \"Bearing the hope to return to dust...\" this turn\n\n<color=#ff6000><mark color=#ff000040><b><u>Take -50% damage from Skills used by enemies that do not have [FlowerLaurelWreathMirror]</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u> Take +150% damage from enemies that have [FlowerLaurelWreathMirror]</color></mark></b></u>",
+      "flavor": "Flowers wilt. Then they bloom again."
+    },
+    {
+      "id": 163503,
+      "name": "Spring's Advent",
+      "desc": "Deal 20 SP damage to Staggered enemies\n\nTurn Start: <color=#ff6000><mark color=#ff000040><b><u>If there is a target in Panic or in Corrosion, use \"... It shall go back to the grave with all that desires to live\" on the said target</color></mark></b></u> (max 2 times per turn, prioritizes the slowest enemies in ascending order of Speed, excluding Assist Units)\n\nIf the said Skill killed the target, summon 1 \"One Who Emerged from the Earth\" next turn\n- This effect does not activate when there are 4 \"One Who Emerged from the Earth\" on the field",
+      "flavor": "When spring comes, it shall bloom."
+    },
+    {
+      "id": 163601,
+      "name": "From the Earth",
+      "desc": "This unit does not take damage from [Combustion] and [Laceration]\n\n<color=#ff6000><mark color=#ff000040><b><u>+100% to Stagger Threshold raised by [Vibration]</color></mark></b></u>\n\n<color=#ff6000><mark color=#ff000040><b><u>This unit is defeated when Staggered</color></mark></b></u>",
+      "flavor": "Back to the earth."
+    },
+    {
+      "id": 163701,
+      "name": "Ceaseless Wailing",
+      "desc": "Upon entering the Encounter for the first time, change SP to -45 and enter Panic state",
+      "flavor": "The children of the thing of eld are no more."
+    },
+    {
+      "id": 163702,
+      "name": "Tangled Black Thread",
+      "desc": "The effects of this unit's Skills, Low Morale, and Panic inflict [TangleBlackYarn] on the enemy\n※ [TangleBlackYarn] can be reduced either by <color=#ff6000><mark color=#ff000040><b><u>using Defense Skills or via certain Skills of this unit</color></mark></b></u>\nWhen hit, activate the following effects:\n- Gain 1 [SickBlackYarn]\n- If the Skill that hit this unit is a <color=#ff6000><mark color=#ff000040><b><u>Slash Skill</color></mark></b></u>, gain 1 additional [SickBlackYarn]\n- If the Skill that hit this unit has <color=#ff6000><mark color=#ff000040><b><u>5+ Atk Weight</color></mark></b></u>, gain [HeavyBlackYarn] next turn (once per turn)",
+      "flavor": "The black thread wound around its body was not there before. By sheer fortune, when the previous age gave way to the next, those threads coiled around the body of the thing of eld. Wrapped in thread, it survived into the Age of the Department Store. Now, those black threads begin to come undone.\n\nBefore the Age of the Aquarium, came the Age of the Plaza, the Age of the Bomb Shelters, the Age of the Courtroom, and many others. Their names and forms may have differed, but the essence that drove the workings of the Sisyphe System remained ever the same.\n\nWith each passing Age, people adapted to the transformed world, enduring one era after another in their human form.\n\nWhat lies tangled in the threads of the present Age is not merely that of the two preceding Ages, but every Age that has settled here, layer upon layer."
+    },
+    {
+      "id": 163703,
+      "name": "Into the Waters of Eld",
+      "desc": "If a Part becomes <color=#ff6000><mark color=#ff000040><b><u>Staggered</color></mark></b></u>, remove <color=#ff6000><mark color=#ff000040><b><u>1 Stagger Threshold from other Parts and end the turn</color></mark></b></u>; then, all Parts gain [HideBlackYarn] next turn\n\n<color=#ff6000><mark color=#ff000040><b><u>If [HideBlackYarn] expired due to being hit</color></mark></b></u>,\n- Gain 10 [SickBlackYarn]\n- If [SickBlackYarn] was gained beyond its max cap, gain 3 Fragile this turn and next turn\n\nTurn End: If [HideBlackYarn] expired,\n- Gain (7 - remaining Potency) [SickBlackYarn]\n- Gain 1 [AngryBlackYarn] next turn",
+      "flavor": "Into the embrace of the sea from a bygone age, where once it swam as naturally and freely as could be."
+    },
+    {
+      "id": 163704,
+      "name": "Lingering Dampness",
+      "desc": "Take less HP and SP damage from [Combustion], [Laceration], [Vibration], [Burst], and [Sinking]; -50% to Stagger Threshold raised by [Vibration]\n\nThis unit's Panic Type does not change when inflicted with an effect that changes Panic Types\nTurn End: If this unit is in Panic, SP returns to 0",
+      "flavor": "Aquarium Sisyphe is gone, yet this body still retains a faint trace of the water from those days—moisture that has not yet turned to thread."
     }
   ]
 }

@@ -109,7 +109,7 @@
       "id": 11002,
       "updatedDate": 20230227,
       "appearance": "11002_Sinclair_SwordGroupAppearance",
-      "unitKeywordList": [ "CLAN", "SMALL", "SALSOO" ],
+      "unitKeywordList": [ "CLAN", "SMALL", "SALSOO", "EASTERN" ],
       "associationList": [ "BLADE_LINEAGE" ],
       "skillKeywordList": [ "Breath", "Laceration" ],
       "characterId": 10,
@@ -1259,7 +1259,7 @@
       "id": 11013,
       "updatedDate": 20250619,
       "appearance": "11013_Sinclair_Thumb_SoldatoAppearance",
-      "unitKeywordList": [ "SMALL", "FINGER", "THUMB_LEVEL_SOLDATO_TWO" ],
+      "unitKeywordList": [ "SMALL", "FINGER", "THUMB_LEVEL_SOLDATO_TWO", "EASTERN" ],
       "associationList": [ "THUMB_FINGER" ],
       "skillKeywordList": [ "Combustion", "Vibration" ],
       "characterId": 10,
@@ -1373,7 +1373,7 @@
       "id": 11014,
       "updatedDate": 20250828,
       "appearance": "11014_Sinclair_Heishou_YouAppearance",
-      "unitKeywordList": [ "SMALL", "BLACK_BEAST" ],
+      "unitKeywordList": [ "SMALL", "BLACK_BEAST", "EASTERN", "SERVANT" ],
       "associationList": [ "BLACK_BEAST_CHICKEN","H_CORP" ],
       "skillKeywordList": [ "Burst", "Combustion" ],
       "characterId": 10,
@@ -1476,7 +1476,7 @@
       "id": 11015,
       "updatedDate": 20260205,
       "appearance": "11015_Sinclair_PinkyFinger_DiscipleAppearance",
-      "unitKeywordList": [ "SMALL", "SPIDER_HOUSE_DISCIPLE" ],
+      "unitKeywordList": [ "SMALL", "SPIDER_HOUSE_DISCIPLE", "SERVANT" ],
       "associationList": [ "SPIDER_HOUSE" ],
       "skillKeywordList": [ "Breath", "Laceration" ],
       "unitScriptID" : "11015",
@@ -1833,6 +1833,125 @@
         }
       ],
       "personalityUIConfig": { "companyYPivot": 0.9 }
+    },
+    {
+      "id": 11018,
+      "updatedDate": 20261210,
+      "appearance": "11018_Sinclair_NightDrifterAppearance",
+      "unitKeywordList": [
+        "SMALL",
+        "EASTERN",
+        "MENTOR"
+      ],
+      "associationList": [
+        "H_CORP", "TEN_BLADES_EAST_CANCELED"
+      ],
+      "skillKeywordList": [
+        "Breath",
+        "Burst"
+      ],
+      "unitScriptID" : "11018",
+      "characterId": 10,
+      "panicType": 9999,
+      "season": 8,
+      "additionalAttachment": "EVENT",
+      "defenseSkillIDList": [
+        1101804
+      ],
+      "panicSkillOnErosion": 1000104,
+      "slotWeightConditionList": [
+        "Default1"
+      ],
+      "rank": 3,
+      "hp": {
+        "defaultStat": 83,
+        "incrementByLevel": 2.85
+      },
+      "defCorrection": 0,
+      "minSpeedList": [
+        3,
+        3,
+        4,
+        4
+      ],
+      "maxSpeedList": [
+        6,
+        7,
+        7,
+        7
+      ],
+      "uniqueAttribute": "SCARLET",
+      "mentalConditionInfo": {
+        "add": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnWinDuelAsParryingCountMultiply10AndPlus20Percent"
+              },
+              {
+                "conditionID": "OnKillEnemyAsLevelRatioMultiply10"
+              },
+              {
+                "conditionID": "OnKillEnemyByOtherAllyAsLevelRatioMultiply5"
+              }
+            ]
+          }
+        ],
+        "min": [
+          {
+            "level": 1,
+            "conditionIDList": [
+              {
+                "conditionID": "OnDieAllyAsLevelRatio10"
+              }
+            ]
+          }
+        ]
+      },
+      "breakSection": {
+        "sectionList": [
+          60
+        ]
+      },
+      "resistInfo": {
+        "atkResistList": [
+          {
+            "type": "SLASH",
+            "value": 0.5
+          },
+          {
+            "type": "PENETRATE",
+            "value": 2
+          },
+          {
+            "type": "HIT",
+            "value": 1
+          }
+        ]
+      },
+      "attributeList": [
+        {
+          "skillId": 1101801,
+          "number": 3
+        },
+        {
+          "skillId": 1101802,
+          "number": 2
+        },
+        {
+          "skillId": 1101803,
+          "number": 1
+        },
+        {
+          "skillId": 1101805,
+          "number": 0
+        },
+        {
+          "skillId": 1101806,
+          "number": 0
+        }
+      ]
     }
   ]
 }
